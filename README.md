@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-11-27T14:23:48Z`_
+_Last dataset build: `2026-11-28T13:39:14Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-11-27T14:23:48Z`_
+_Last updated: `2026-11-28T13:39:14Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS6849 | UKRTELNET - JSC _Ukrtelecom_, UA | UA | `evidence_decreased` | 8761 | 2242 | -6519 |
-| AS24940 | HETZNER-AS - Hetzner Online GmbH, DE | DE | `evidence_decreased` | 26099 | 24309 | -1790 |
-| AS202468 | AbrArvan-AS - Noyan Abr Arvan Co. ( Private Joint Stock), IR | IR | `evidence_decreased` | 3485 | 1782 | -1703 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 496548 | 497870 | +1322 |
-| AS206092 | SECFIREWALLAS - F.N.S. HOLDINGS LIMITED, CY | NL | `evidence_decreased` | 8570 | 7284 | -1286 |
-| AS6079 | RCN-AS - RCN, US | US | `evidence_decreased` | 30610 | 29343 | -1267 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76375 | 77632 | +1257 |
-| AS62240 | Clouvider - Clouvider Limited, GB | GB | `evidence_decreased` | 9385 | 8619 | -766 |
-| AS10753 | LUMEN-LEGACY-L3-CUSTOMER-SHARED-USE - Level 3 Parent, LLC, US | US | `evidence_increased` | 2241 | 2984 | +743 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_decreased` | 40696 | 40044 | -652 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 127922 | 127306 | -616 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_increased` | 36686 | 37236 | +550 |
-| AS203214 | HulumTele - Hulum Almustakbal Company for Communication Engineering and Services Ltd, IQ | AE | `evidence_decreased` | 1347 | 805 | -542 |
-| AS56340 | UmnyeSeti-AS - Grand Ltd, RU | RU | `evidence_decreased` | 1814 | 1277 | -537 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 2727 | 3249 | +522 |
-| AS8075 | MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US | US | `evidence_decreased` | 53192 | 52671 | -521 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_increased` | 20758 | 21260 | +502 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 27687 | 27194 | -493 |
-| AS209372 | WSTelecom_Customers - WS Telecom Inc, US | RU | `evidence_increased` | 1180 | 1649 | +469 |
-| AS214602 | DATACENTER-CLUSTER-FL-AS - AI DATACENTER LIMITED, GB | VG | `evidence_increased` | 43 | 511 | +468 |
-| AS204339 | FIRSTSERVER-FL-AS - FIRST SERVER, SOCIEDAD LIMITADA, ES | GR | `risk_level_changed` | 505 | 41 | -464 |
-| AS1267 | ASN-WINDTRE - WIND TRE S.P.A., IT | IT | `evidence_decreased` | 1138 | 676 | -462 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 48411 | 48853 | +442 |
-| AS15557 | LDCOMNET - Societe Francaise Du Radiotelephone - SFR SA, FR | FR | `evidence_decreased` | 1365 | 947 | -418 |
-| AS6697 | BELPAK-AS - Republican Unitary Telecommunication Enterprise Beltelecom, BY | BY | `evidence_decreased` | 1558 | 1229 | -329 |
+| AS6849 | UKRTELNET - JSC _Ukrtelecom_, UA | UA | `evidence_increased` | 2242 | 8847 | +6605 |
+| AS202468 | AbrArvan-AS - Noyan Abr Arvan Co. ( Private Joint Stock), IR | IR | `evidence_increased` | 1782 | 3482 | +1700 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 127306 | 125723 | -1583 |
+| AS24940 | HETZNER-AS - Hetzner Online GmbH, DE | DE | `evidence_increased` | 24309 | 25739 | +1430 |
+| AS8075 | MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US | US | `evidence_decreased` | 52671 | 51251 | -1420 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77632 | 76435 | -1197 |
+| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_decreased` | 6720 | 5851 | -869 |
+| AS55836 | RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN | IN | `evidence_decreased` | 4706 | 3989 | -717 |
+| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_decreased` | 7613 | 7003 | -610 |
+| AS203214 | HulumTele - Hulum Almustakbal Company for Communication Engineering and Services Ltd, IQ | AE | `evidence_increased` | 805 | 1345 | +540 |
+| AS56340 | UmnyeSeti-AS - Grand Ltd, RU | RU | `evidence_increased` | 1277 | 1816 | +539 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_decreased` | 497870 | 497340 | -530 |
+| AS9829 | BSNL-NIB - National Internet Backbone, IN | IN | `evidence_decreased` | 11722 | 11220 | -502 |
+| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3249 | 2767 | -482 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 76795 | 76320 | -475 |
+| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_increased` | 591 | 1049 | +458 |
+| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 40044 | 40471 | +427 |
+| AS15557 | LDCOMNET - Societe Francaise Du Radiotelephone - SFR SA, FR | FR | `evidence_increased` | 947 | 1364 | +417 |
+| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 115235 | 115633 | +398 |
+| AS137899 | ILAYERLIMITED-AS-AP - I LAYER LIMITED, HK | HK | `evidence_decreased` | 402 | 18 | -384 |
+| AS27947 | AS27947 - Telconet S.A, EC | EC | `evidence_decreased` | 1970 | 1601 | -369 |
+| AS6697 | BELPAK-AS - Republican Unitary Telecommunication Enterprise Beltelecom, BY | BY | `evidence_increased` | 1229 | 1569 | +340 |
+| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 4011 | 3685 | -326 |
+| AS9299 | IPG-AS-AP - Philippine Long Distance Telephone Company, PH | PH | `evidence_decreased` | 3326 | 3001 | -325 |
+| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | DE | `evidence_decreased` | 440 | 145 | -295 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
