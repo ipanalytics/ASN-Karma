@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-11-28T13:39:14Z`_
+_Last dataset build: `2026-11-29T13:48:23Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-11-28T13:39:14Z`_
+_Last updated: `2026-11-29T13:48:23Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS6849 | UKRTELNET - JSC _Ukrtelecom_, UA | UA | `evidence_increased` | 2242 | 8847 | +6605 |
-| AS202468 | AbrArvan-AS - Noyan Abr Arvan Co. ( Private Joint Stock), IR | IR | `evidence_increased` | 1782 | 3482 | +1700 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 127306 | 125723 | -1583 |
-| AS24940 | HETZNER-AS - Hetzner Online GmbH, DE | DE | `evidence_increased` | 24309 | 25739 | +1430 |
-| AS8075 | MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US | US | `evidence_decreased` | 52671 | 51251 | -1420 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77632 | 76435 | -1197 |
-| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_decreased` | 6720 | 5851 | -869 |
-| AS55836 | RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN | IN | `evidence_decreased` | 4706 | 3989 | -717 |
-| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_decreased` | 7613 | 7003 | -610 |
-| AS203214 | HulumTele - Hulum Almustakbal Company for Communication Engineering and Services Ltd, IQ | AE | `evidence_increased` | 805 | 1345 | +540 |
-| AS56340 | UmnyeSeti-AS - Grand Ltd, RU | RU | `evidence_increased` | 1277 | 1816 | +539 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_decreased` | 497870 | 497340 | -530 |
-| AS9829 | BSNL-NIB - National Internet Backbone, IN | IN | `evidence_decreased` | 11722 | 11220 | -502 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3249 | 2767 | -482 |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 76795 | 76320 | -475 |
-| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_increased` | 591 | 1049 | +458 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 40044 | 40471 | +427 |
-| AS15557 | LDCOMNET - Societe Francaise Du Radiotelephone - SFR SA, FR | FR | `evidence_increased` | 947 | 1364 | +417 |
-| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 115235 | 115633 | +398 |
-| AS137899 | ILAYERLIMITED-AS-AP - I LAYER LIMITED, HK | HK | `evidence_decreased` | 402 | 18 | -384 |
-| AS27947 | AS27947 - Telconet S.A, EC | EC | `evidence_decreased` | 1970 | 1601 | -369 |
-| AS6697 | BELPAK-AS - Republican Unitary Telecommunication Enterprise Beltelecom, BY | BY | `evidence_increased` | 1229 | 1569 | +340 |
-| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 4011 | 3685 | -326 |
-| AS9299 | IPG-AS-AP - Philippine Long Distance Telephone Company, PH | PH | `evidence_decreased` | 3326 | 3001 | -325 |
-| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | DE | `evidence_decreased` | 440 | 145 | -295 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_increased` | 76320 | 112275 | +35955 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 125723 | 122941 | -2782 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76435 | 77614 | +1179 |
+| AS63179 | TWITTER - Twitter Inc., US | US | `risk_level_changed` | 951 | 45 | -906 |
+| AS399628 | IMR-AS-01 - Internet Measurement Research, US | US | `evidence_increased` | 519 | 1305 | +786 |
+| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 2767 | 3266 | +499 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 48989 | 49462 | +473 |
+| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 115633 | 116104 | +471 |
+| AS213945 | AS213945 - DATA HOME YAZILIM BILGI TEKNOLOJILERI TICARET LIMITED SIRKETI, TR | TR | `evidence_increased` | 228 | 597 | +369 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 21494 | 21168 | -326 |
+| AS197170 | TECHTIES-AS - TechTies Inc., SC | BG | `evidence_increased` | 844 | 1143 | +299 |
+| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | US | `evidence_increased` | 145 | 442 | +297 |
+| AS136907 | HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK | SG | `evidence_decreased` | 5758 | 5479 | -279 |
+| AS213954 | GTS-AS - Global Transit Systems LLC, US | US | `evidence_increased` | 5100 | 5359 | +259 |
+| AS265579 | AS265579 - TELECOMUNICACIONES OTOMIES, MX | MX | `evidence_increased` | 283 | 538 | +255 |
+| AS213388 | IIC-AS - IIC RAIL LIMITED, GB | DE | `risk_level_changed` | 16 | 256 | +240 |
+| AS50360 | TAMATIYA-AS - Tamatiya EOOD, BG | BG | `evidence_increased` | 262 | 497 | +235 |
+| AS9009 | M247 - M247 Europe SRL, RO | RO | `evidence_decreased` | 15027 | 14793 | -234 |
+| AS215925 | VPSVAULTHOST - VPSVAULT.HOST LTD, GB | SC | `evidence_increased` | 308 | 527 | +219 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 497340 | 497556 | +216 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 27379 | 27185 | -194 |
+| AS210328 | ALMAZ - AO ALMAZ, RU | RU | `evidence_increased` | 48 | 238 | +190 |
+| AS9465 | AGOTOZPTELTD-AS-AP - AGOTOZ PTE. LTD., SG | SC | `evidence_decreased` | 256 | 67 | -189 |
+| AS131279 | STAR-KP - Ryugyong-dong, KP | KP | `risk_level_changed` | 242 | 53 | -189 |
+| AS152698 | ZORN-AS-AP - Zorn Technologies, BD | ES | `evidence_increased` | 14 | 202 | +188 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
