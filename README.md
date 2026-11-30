@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-11-29T13:48:23Z`_
+_Last dataset build: `2026-11-30T16:13:55Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-11-29T13:48:23Z`_
+_Last updated: `2026-11-30T16:13:55Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_increased` | 76320 | 112275 | +35955 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 125723 | 122941 | -2782 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76435 | 77614 | +1179 |
-| AS63179 | TWITTER - Twitter Inc., US | US | `risk_level_changed` | 951 | 45 | -906 |
-| AS399628 | IMR-AS-01 - Internet Measurement Research, US | US | `evidence_increased` | 519 | 1305 | +786 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 2767 | 3266 | +499 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 48989 | 49462 | +473 |
-| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 115633 | 116104 | +471 |
-| AS213945 | AS213945 - DATA HOME YAZILIM BILGI TEKNOLOJILERI TICARET LIMITED SIRKETI, TR | TR | `evidence_increased` | 228 | 597 | +369 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 21494 | 21168 | -326 |
-| AS197170 | TECHTIES-AS - TechTies Inc., SC | BG | `evidence_increased` | 844 | 1143 | +299 |
-| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | US | `evidence_increased` | 145 | 442 | +297 |
-| AS136907 | HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK | SG | `evidence_decreased` | 5758 | 5479 | -279 |
-| AS213954 | GTS-AS - Global Transit Systems LLC, US | US | `evidence_increased` | 5100 | 5359 | +259 |
-| AS265579 | AS265579 - TELECOMUNICACIONES OTOMIES, MX | MX | `evidence_increased` | 283 | 538 | +255 |
-| AS213388 | IIC-AS - IIC RAIL LIMITED, GB | DE | `risk_level_changed` | 16 | 256 | +240 |
-| AS50360 | TAMATIYA-AS - Tamatiya EOOD, BG | BG | `evidence_increased` | 262 | 497 | +235 |
-| AS9009 | M247 - M247 Europe SRL, RO | RO | `evidence_decreased` | 15027 | 14793 | -234 |
-| AS215925 | VPSVAULTHOST - VPSVAULT.HOST LTD, GB | SC | `evidence_increased` | 308 | 527 | +219 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 497340 | 497556 | +216 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 27379 | 27185 | -194 |
-| AS210328 | ALMAZ - AO ALMAZ, RU | RU | `evidence_increased` | 48 | 238 | +190 |
-| AS9465 | AGOTOZPTELTD-AS-AP - AGOTOZ PTE. LTD., SG | SC | `evidence_decreased` | 256 | 67 | -189 |
-| AS131279 | STAR-KP - Ryugyong-dong, KP | KP | `risk_level_changed` | 242 | 53 | -189 |
-| AS152698 | ZORN-AS-AP - Zorn Technologies, BD | ES | `evidence_increased` | 14 | 202 | +188 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 122941 | 124798 | +1857 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77614 | 76610 | -1004 |
+| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 10303 | 11094 | +791 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 497556 | 498293 | +737 |
+| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3266 | 2754 | -512 |
+| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 116104 | 116608 | +504 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 112275 | 111834 | -441 |
+| AS8151 | AS8151 - UNINET, MX | MX | `evidence_increased` | 5161 | 5528 | +367 |
+| AS55836 | RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN | IN | `evidence_increased` | 3943 | 4261 | +318 |
+| AS4788 | TTSSB-MY - TM TECHNOLOGY SERVICES SDN. BHD., MY | MY | `evidence_increased` | 2487 | 2790 | +303 |
+| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | DE | `evidence_decreased` | 442 | 146 | -296 |
+| AS36903 | Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM - Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM, MA | MA | `evidence_increased` | 1868 | 2162 | +294 |
+| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_increased` | 7159 | 7438 | +279 |
+| AS8193 | BRM-AS - _Uzbektelekom_ Joint Stock Company, UZ | UZ | `evidence_increased` | 2535 | 2811 | +276 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 21168 | 20895 | -273 |
+| AS22927 | AS22927 - Telefonica de Argentina, AR | AR | `evidence_increased` | 3782 | 4042 | +260 |
+| AS215925 | VPSVAULTHOST - VPSVAULT.HOST LTD, GB | SC | `evidence_decreased` | 527 | 272 | -255 |
+| AS60404 | Liteserver - The Infrastructure Group B.V., NL | NL | `evidence_increased` | 1219 | 1469 | +250 |
+| AS211607 | RECORDEDFUTURE - Securitytrails, LLC, US | US | `evidence_decreased` | 266 | 19 | -247 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_decreased` | 49462 | 49224 | -238 |
+| AS50360 | TAMATIYA-AS - Tamatiya EOOD, BG | BG | `evidence_decreased` | 497 | 263 | -234 |
+| AS12389 | ROSTELECOM-AS - PJSC Rostelecom, RU | RU | `evidence_increased` | 21997 | 22227 | +230 |
+| AS17557 | PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK | PK | `evidence_increased` | 3679 | 3892 | +213 |
+| AS62513 | GOCODEIT-INC - GoCodeIT Inc, CA | CA | `evidence_decreased` | 327 | 128 | -199 |
+| AS150436 | BYTEPLUS-AS-AP - Byteplus Pte. Ltd., SG | SG | `evidence_increased` | 3341 | 3536 | +195 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
