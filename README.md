@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-01T23:12:45Z`_
+_Last dataset build: `2026-12-03T04:21:07Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-01T23:12:45Z`_
+_Last updated: `2026-12-03T04:21:07Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76610 | 78048 | +1438 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 170577 | 171818 | +1241 |
-| AS6205 | HizliNet-Teknoloji - HizliNet Teknoloji A.S., TR | TR | `evidence_increased` | 10 | 1142 | +1132 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_increased` | 20895 | 21727 | +832 |
-| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 11094 | 11697 | +603 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 2754 | 3319 | +565 |
-| AS6823 | TR-3C1B-TELEKOM - 3C1B Telekomunikasyon ve Internet Hiz. San. ve Tic. A.S., TR | TR | `risk_level_changed` | 2 | 479 | +477 |
-| AS9121 | TTNet - Turk Telekomunikasyon Anonim Sirketi, TR | TR | `evidence_decreased` | 4897 | 4440 | -457 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 40375 | 40831 | +456 |
-| AS47331 | TTNET - TTNet A.S., TR | TR | `evidence_increased` | 160 | 616 | +456 |
-| AS17497 | LGHL-AS-AP - Liasail Global Hongkong Limited, HK | SC | `evidence_decreased` | 8402 | 7960 | -442 |
-| AS398781 | OSL-188 - OCULUS NETWORKS INC, US | DE | `risk_level_changed` | 453 | 13 | -440 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 37244 | 36806 | -438 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 498293 | 498692 | +399 |
-| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_increased` | 12709 | 13095 | +386 |
-| AS150436 | BYTEPLUS-AS-AP - Byteplus Pte. Ltd., SG | SG | `evidence_increased` | 3536 | 3913 | +377 |
-| AS200740 | FIRST-SERVER-EU-AS - FIRST SERVER, SOCIEDAD LIMITADA, ES | GR | `evidence_decreased` | 1278 | 935 | -343 |
-| AS4637 | ASN-TELSTRA-GLOBAL - Telstra Global, HK | US | `evidence_increased` | 2355 | 2691 | +336 |
-| AS13335 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_increased` | 5532 | 5848 | +316 |
-| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | US | `evidence_increased` | 146 | 444 | +298 |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_increased` | 111834 | 112125 | +291 |
-| AS35916 | MULTA-ASN1 - MULTACOM CORPORATION, US | SC | `evidence_increased` | 2835 | 3113 | +278 |
-| AS17557 | PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK | PK | `evidence_decreased` | 3892 | 3621 | -271 |
-| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_increased` | 7438 | 7698 | +260 |
-| AS269730 | AS269730 - TECNOVEN SERVICES CA, VE | US | `evidence_decreased` | 392 | 132 | -260 |
+| AS47331 | TTNET - TTNet A.S., TR | TR | `evidence_increased` | 616 | 3257 | +2641 |
+| AS9121 | TTNet - Turk Telekomunikasyon Anonim Sirketi, TR | TR | `evidence_decreased` | 4440 | 1826 | -2614 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_increased` | 27309 | 28548 | +1239 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 124559 | 123469 | -1090 |
+| AS15169 | GOOGLE - Google LLC, US | US | `evidence_increased` | 1850 | 2464 | +614 |
+| AS19527 | GOOGLE-2 - Google LLC, US | US | `evidence_decreased` | 1128 | 520 | -608 |
+| AS153671 | LGHL-AS-AP - Liasail Global Hongkong Limited, HK | SC | `risk_level_changed` | 1 | 554 | +553 |
+| AS17557 | PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK | PK | `evidence_decreased` | 3621 | 3081 | -540 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 112125 | 111619 | -506 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 36806 | 36326 | -480 |
+| AS271042 | AS271042 - BOT INTERNET E SERVICOS DE TELECOMUNICACOES LTDA, BR | BR | `risk_level_changed` | 385 | 1 | -384 |
+| AS13335 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_decreased` | 5848 | 5477 | -371 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 21727 | 21376 | -351 |
+| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 11697 | 11998 | +301 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 49337 | 49638 | +301 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 78048 | 78340 | +292 |
+| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_decreased` | 13095 | 12821 | -274 |
+| AS35916 | MULTA-ASN1 - MULTACOM CORPORATION, US | SC | `evidence_decreased` | 3113 | 2848 | -265 |
+| AS150436 | BYTEPLUS-AS-AP - Byteplus Pte. Ltd., SG | SG | `evidence_increased` | 3913 | 4172 | +259 |
+| AS269730 | AS269730 - TECNOVEN SERVICES CA, VE | US | `evidence_increased` | 132 | 390 | +258 |
+| AS38705 | DACOM-AS-KR-KR - KOREA DATA, KR | KR | `evidence_increased` | 218 | 469 | +251 |
+| AS216138 | SKYQUANTUM-TELECOM - SKYQUANTUM TELECOM LTD., GB | MY | `evidence_decreased` | 335 | 84 | -251 |
+| AS43350 | NFORCE - NForce Entertainment B.V., NL | NL | `evidence_increased` | 252 | 501 | +249 |
+| AS206264 | AMARUTU-TECHNOLOGY - Amarutu Technology Ltd, SC | SC | `evidence_increased` | 231 | 479 | +248 |
+| AS29319 | ASN-IMSYS - Informational-measuring systems Ltd., RU | RU | `evidence_decreased` | 395 | 161 | -234 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
