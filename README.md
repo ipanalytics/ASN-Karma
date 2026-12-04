@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-03T04:21:07Z`_
+_Last dataset build: `2026-12-04T05:35:25Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-03T04:21:07Z`_
+_Last updated: `2026-12-04T05:35:25Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS47331 | TTNET - TTNet A.S., TR | TR | `evidence_increased` | 616 | 3257 | +2641 |
-| AS9121 | TTNet - Turk Telekomunikasyon Anonim Sirketi, TR | TR | `evidence_decreased` | 4440 | 1826 | -2614 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_increased` | 27309 | 28548 | +1239 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 124559 | 123469 | -1090 |
-| AS15169 | GOOGLE - Google LLC, US | US | `evidence_increased` | 1850 | 2464 | +614 |
-| AS19527 | GOOGLE-2 - Google LLC, US | US | `evidence_decreased` | 1128 | 520 | -608 |
-| AS153671 | LGHL-AS-AP - Liasail Global Hongkong Limited, HK | SC | `risk_level_changed` | 1 | 554 | +553 |
-| AS17557 | PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK | PK | `evidence_decreased` | 3621 | 3081 | -540 |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 112125 | 111619 | -506 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 36806 | 36326 | -480 |
-| AS271042 | AS271042 - BOT INTERNET E SERVICOS DE TELECOMUNICACOES LTDA, BR | BR | `risk_level_changed` | 385 | 1 | -384 |
-| AS13335 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_decreased` | 5848 | 5477 | -371 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 21727 | 21376 | -351 |
-| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 11697 | 11998 | +301 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 49337 | 49638 | +301 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 78048 | 78340 | +292 |
-| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_decreased` | 13095 | 12821 | -274 |
-| AS35916 | MULTA-ASN1 - MULTACOM CORPORATION, US | SC | `evidence_decreased` | 3113 | 2848 | -265 |
-| AS150436 | BYTEPLUS-AS-AP - Byteplus Pte. Ltd., SG | SG | `evidence_increased` | 3913 | 4172 | +259 |
-| AS269730 | AS269730 - TECNOVEN SERVICES CA, VE | US | `evidence_increased` | 132 | 390 | +258 |
-| AS38705 | DACOM-AS-KR-KR - KOREA DATA, KR | KR | `evidence_increased` | 218 | 469 | +251 |
-| AS216138 | SKYQUANTUM-TELECOM - SKYQUANTUM TELECOM LTD., GB | MY | `evidence_decreased` | 335 | 84 | -251 |
-| AS43350 | NFORCE - NForce Entertainment B.V., NL | NL | `evidence_increased` | 252 | 501 | +249 |
-| AS206264 | AMARUTU-TECHNOLOGY - Amarutu Technology Ltd, SC | SC | `evidence_increased` | 231 | 479 | +248 |
-| AS29319 | ASN-IMSYS - Informational-measuring systems Ltd., RU | RU | `evidence_decreased` | 395 | 161 | -234 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 21376 | 20045 | -1331 |
+| AS9121 | TTNet - Turk Telekomunikasyon Anonim Sirketi, TR | TR | `evidence_increased` | 1826 | 2584 | +758 |
+| AS47331 | TTNET - TTNet A.S., TR | TR | `evidence_decreased` | 3257 | 2544 | -713 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 171606 | 170971 | -635 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 498923 | 499530 | +607 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_increased` | 111619 | 112218 | +599 |
+| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 11998 | 12523 | +525 |
+| AS16321 | AICONET-AS - Petersburg Internet Network ltd., RU | RU | `new_asn` | 0 | 478 | +478 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 36326 | 35852 | -474 |
+| AS29465 | VCG-AS - MTN NIGERIA Communication limited, NG | NG | `evidence_increased` | 884 | 1303 | +419 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_decreased` | 49638 | 49256 | -382 |
+| AS15704 | AS15704 - XFERA Moviles S.A., ES | ES | `evidence_increased` | 1130 | 1510 | +380 |
+| AS9930 | TTNET-MY - TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah Alam Selangor, Malaysia, MY | MY | `evidence_decreased` | 792 | 458 | -334 |
+| AS4637 | ASN-TELSTRA-GLOBAL - Telstra Global, HK | US | `evidence_decreased` | 2691 | 2363 | -328 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_increased` | 28548 | 28852 | +304 |
+| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 3847 | 3554 | -293 |
+| AS62904 | AS62904 - Eonix Corporation, US | US | `evidence_increased` | 4233 | 4505 | +272 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 78340 | 78607 | +267 |
+| AS29319 | ASN-IMSYS - Informational-measuring systems Ltd., RU | RU | `evidence_increased` | 161 | 395 | +234 |
+| AS11878 | TZULO - tzulo, inc., US | US | `evidence_increased` | 3767 | 3987 | +220 |
+| AS40065 | CNSERVERS - CNSERVERS LLC, US | US | `evidence_increased` | 2314 | 2507 | +193 |
+| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 116623 | 116797 | +174 |
+| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_increased` | 6106 | 6277 | +171 |
+| AS58065 | PacketExchange - Orion Network Limited, GB | SC | `evidence_increased` | 467 | 633 | +166 |
+| AS31898 | ORACLE-BMC-31898 - Oracle Corporation, US | US | `evidence_increased` | 37714 | 37879 | +165 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
