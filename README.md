@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-05T13:48:08Z`_
+_Last dataset build: `2026-12-06T13:58:17Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-05T13:48:08Z`_
+_Last updated: `2026-12-06T13:58:17Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 607 | 21949 | +21342 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 123592 | 121966 | -1626 |
-| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 3554 | 1995 | -1559 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 35852 | 34576 | -1276 |
-| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_decreased` | 11757 | 10563 | -1194 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_decreased` | 499530 | 498340 | -1190 |
-| AS20055 | AS-WHOLESAIL - Wholesail networks LLC, US | US | `evidence_increased` | 108 | 1228 | +1120 |
-| AS154321 | CCSB-AS-AP - CORENET CLOUD SDN. BHD., MY | SC | `evidence_decreased` | 1318 | 320 | -998 |
-| AS20115 | CHARTER-20115 - Charter Communications LLC, US | US | `evidence_increased` | 1911 | 2891 | +980 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_increased` | 20045 | 20822 | +777 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 170971 | 170354 | -617 |
-| AS55836 | RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN | IN | `evidence_decreased` | 4308 | 3728 | -580 |
-| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 12523 | 13075 | +552 |
-| AS400940 | RAILWAY - Railway, US | US | `evidence_decreased` | 839 | 352 | -487 |
-| AS205964 | code200-180 - UAB code200, LT | GB | `evidence_decreased` | 1055 | 583 | -472 |
-| AS197450 | SUNUCUN - Sunucun Bilgi Iletisim Teknolojileri ve Ticaret Ltd. Sti., TR | US | `evidence_decreased` | 556 | 111 | -445 |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_increased` | 112218 | 112601 | +383 |
-| AS15704 | AS15704 - XFERA Moviles S.A., ES | ES | `evidence_decreased` | 1510 | 1129 | -381 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_decreased` | 41023 | 40672 | -351 |
-| AS262287 | AS262287 - Latitude.sh LTDA, BR | US | `evidence_increased` | 2562 | 2878 | +316 |
-| AS63737 | VIETSERVER-AS-VN - VIETSERVER SERVICES TECHNOLOGY COMPANY LIMITED, VN | VN | `evidence_decreased` | 3941 | 3626 | -315 |
-| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `new_asn` | 0 | 284 | +284 |
-| AS50304 | BLIX - Blix Solutions AS, NO | GB | `evidence_decreased` | 1267 | 1003 | -264 |
-| AS43350 | NFORCE - NForce Entertainment B.V., NL | NL | `evidence_decreased` | 503 | 264 | -239 |
-| AS54004 | LIGHTPATH - Cablevision Lightpath LLC, US | US | `evidence_decreased` | 2875 | 2637 | -238 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 78581 | 76090 | -2491 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 112601 | 110699 | -1902 |
+| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_decreased` | 8131 | 6440 | -1691 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 498340 | 499946 | +1606 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 34576 | 33483 | -1093 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_decreased` | 49226 | 48262 | -964 |
+| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_decreased` | 116921 | 116076 | -845 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 28904 | 28271 | -633 |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 24114 | 24685 | +571 |
+| AS20598 | CYBERSPACE-AS - IDDQD-AS, IL | NG | `evidence_increased` | 60 | 625 | +565 |
+| AS17557 | PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK | PK | `evidence_increased` | 3015 | 3563 | +548 |
+| AS4766 | KIXS-AS-KR-KR - Korea Telecom, KR | KR | `evidence_increased` | 8255 | 8764 | +509 |
+| AS55836 | RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN | IN | `evidence_increased` | 3728 | 4204 | +476 |
+| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3383 | 2911 | -472 |
+| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 21949 | 22421 | +472 |
+| AS12389 | ROSTELECOM-AS - PJSC Rostelecom, RU | RU | `evidence_decreased` | 22579 | 22113 | -466 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 121966 | 122426 | +460 |
+| AS9009 | M247 - M247 Europe SRL, RO | RO | `evidence_decreased` | 15277 | 14838 | -439 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 20822 | 20450 | -372 |
+| AS9930 | TTNET-MY - TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah Alam Selangor, Malaysia, MY | MY | `evidence_increased` | 461 | 816 | +355 |
+| AS13335 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_increased` | 5557 | 5890 | +333 |
+| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_decreased` | 6379 | 6069 | -310 |
+| AS63737 | VIETSERVER-AS-VN - VIETSERVER SERVICES TECHNOLOGY COMPANY LIMITED, VN | VN | `evidence_increased` | 3626 | 3933 | +307 |
+| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | DE | `evidence_decreased` | 450 | 151 | -299 |
+| AS10439 | CARINET - CariNet, Inc., US | US | `evidence_increased` | 3808 | 4065 | +257 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
