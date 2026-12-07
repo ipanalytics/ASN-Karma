@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-06T13:58:17Z`_
+_Last dataset build: `2026-12-07T16:21:06Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-06T13:58:17Z`_
+_Last updated: `2026-12-07T16:21:06Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 78581 | 76090 | -2491 |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 112601 | 110699 | -1902 |
-| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_decreased` | 8131 | 6440 | -1691 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 498340 | 499946 | +1606 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 34576 | 33483 | -1093 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_decreased` | 49226 | 48262 | -964 |
-| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_decreased` | 116921 | 116076 | -845 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 28904 | 28271 | -633 |
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 24114 | 24685 | +571 |
-| AS20598 | CYBERSPACE-AS - IDDQD-AS, IL | NG | `evidence_increased` | 60 | 625 | +565 |
-| AS17557 | PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK | PK | `evidence_increased` | 3015 | 3563 | +548 |
-| AS4766 | KIXS-AS-KR-KR - Korea Telecom, KR | KR | `evidence_increased` | 8255 | 8764 | +509 |
-| AS55836 | RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN | IN | `evidence_increased` | 3728 | 4204 | +476 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3383 | 2911 | -472 |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 21949 | 22421 | +472 |
-| AS12389 | ROSTELECOM-AS - PJSC Rostelecom, RU | RU | `evidence_decreased` | 22579 | 22113 | -466 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 121966 | 122426 | +460 |
-| AS9009 | M247 - M247 Europe SRL, RO | RO | `evidence_decreased` | 15277 | 14838 | -439 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 20822 | 20450 | -372 |
-| AS9930 | TTNET-MY - TIME dotCom Berhad No. 14, Jalan Majistret U1/26 Hicom Glenmarie Industrial Park 40150 Shah Alam Selangor, Malaysia, MY | MY | `evidence_increased` | 461 | 816 | +355 |
-| AS13335 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_increased` | 5557 | 5890 | +333 |
-| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_decreased` | 6379 | 6069 | -310 |
-| AS63737 | VIETSERVER-AS-VN - VIETSERVER SERVICES TECHNOLOGY COMPANY LIMITED, VN | VN | `evidence_increased` | 3626 | 3933 | +307 |
-| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | DE | `evidence_decreased` | 450 | 151 | -299 |
-| AS10439 | CARINET - CariNet, Inc., US | US | `evidence_increased` | 3808 | 4065 | +257 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 110699 | 100329 | -10370 |
+| AS8636 | MAXNET - MAXnet Systems Ltd., RU | RU | `evidence_increased` | 25 | 2946 | +2921 |
+| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_increased` | 6440 | 8057 | +1617 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 122426 | 123772 | +1346 |
+| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_increased` | 12895 | 14010 | +1115 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76090 | 77162 | +1072 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 33483 | 32720 | -763 |
+| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 2911 | 3424 | +513 |
+| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 22421 | 22859 | +438 |
+| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | US | `evidence_increased` | 151 | 456 | +305 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 20450 | 20163 | -287 |
+| AS10439 | CARINET - CariNet, Inc., US | US | `evidence_decreased` | 4065 | 3811 | -254 |
+| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `evidence_decreased` | 284 | 30 | -254 |
+| AS206264 | AMARUTU-TECHNOLOGY - Amarutu Technology Ltd, SC | SC | `evidence_decreased` | 531 | 280 | -251 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 499946 | 500192 | +246 |
+| AS131279 | STAR-KP - Ryugyong-dong, KP | KP | `risk_level_changed` | 53 | 280 | +227 |
+| AS43641 | Sollutium-NL - SOLLUTIUM EU Sp z.o.o., PL | UA | `evidence_increased` | 598 | 812 | +214 |
+| AS47154 | HUSAM-Network - HUSAM A. H. HIJAZI, PS | HK | `evidence_decreased` | 256 | 49 | -207 |
+| AS216014 | BestDC-Limited - BestDC Limited, GB | BG | `evidence_decreased` | 256 | 66 | -190 |
+| AS9465 | AGOTOZPTELTD-AS-AP - AGOTOZ PTE. LTD., SG | SC | `evidence_decreased` | 256 | 68 | -188 |
+| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_decreased` | 8065 | 7906 | -159 |
+| AS213388 | IIC-AS - IIC RAIL LIMITED, GB | DE | `evidence_decreased` | 256 | 97 | -159 |
+| AS208172 | PV-HOSTED - Proton AG, CH | CH | `evidence_increased` | 285 | 442 | +157 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 48262 | 48418 | +156 |
+| AS31898 | ORACLE-BMC-31898 - Oracle Corporation, US | US | `evidence_increased` | 38132 | 38283 | +151 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
