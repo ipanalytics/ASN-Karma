@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-07T16:21:06Z`_
+_Last dataset build: `2026-12-08T15:58:23Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-07T16:21:06Z`_
+_Last updated: `2026-12-08T15:58:23Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 110699 | 100329 | -10370 |
-| AS8636 | MAXNET - MAXnet Systems Ltd., RU | RU | `evidence_increased` | 25 | 2946 | +2921 |
-| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_increased` | 6440 | 8057 | +1617 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 122426 | 123772 | +1346 |
-| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_increased` | 12895 | 14010 | +1115 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76090 | 77162 | +1072 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 33483 | 32720 | -763 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 2911 | 3424 | +513 |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 22421 | 22859 | +438 |
-| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | US | `evidence_increased` | 151 | 456 | +305 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 20450 | 20163 | -287 |
-| AS10439 | CARINET - CariNet, Inc., US | US | `evidence_decreased` | 4065 | 3811 | -254 |
-| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `evidence_decreased` | 284 | 30 | -254 |
-| AS206264 | AMARUTU-TECHNOLOGY - Amarutu Technology Ltd, SC | SC | `evidence_decreased` | 531 | 280 | -251 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 499946 | 500192 | +246 |
-| AS131279 | STAR-KP - Ryugyong-dong, KP | KP | `risk_level_changed` | 53 | 280 | +227 |
-| AS43641 | Sollutium-NL - SOLLUTIUM EU Sp z.o.o., PL | UA | `evidence_increased` | 598 | 812 | +214 |
-| AS47154 | HUSAM-Network - HUSAM A. H. HIJAZI, PS | HK | `evidence_decreased` | 256 | 49 | -207 |
-| AS216014 | BestDC-Limited - BestDC Limited, GB | BG | `evidence_decreased` | 256 | 66 | -190 |
-| AS9465 | AGOTOZPTELTD-AS-AP - AGOTOZ PTE. LTD., SG | SC | `evidence_decreased` | 256 | 68 | -188 |
-| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_decreased` | 8065 | 7906 | -159 |
-| AS213388 | IIC-AS - IIC RAIL LIMITED, GB | DE | `evidence_decreased` | 256 | 97 | -159 |
-| AS208172 | PV-HOSTED - Proton AG, CH | CH | `evidence_increased` | 285 | 442 | +157 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 48262 | 48418 | +156 |
-| AS31898 | ORACLE-BMC-31898 - Oracle Corporation, US | US | `evidence_increased` | 38132 | 38283 | +151 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 100329 | 75003 | -25326 |
+| AS43966 | ITREGION-AS - OOO _IT-Region_, RU | RU | `risk_level_changed` | 5 | 3177 | +3172 |
+| AS62874 | WEB2OBJECTS - Web2Objects LLC, US | US | `evidence_increased` | 1430 | 2949 | +1519 |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 24834 | 26186 | +1352 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77162 | 75976 | -1186 |
+| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_decreased` | 10530 | 9346 | -1184 |
+| AS6205 | HizliNet-Teknoloji - HizliNet Teknoloji A.S., TR | TR | `evidence_decreased` | 1141 | 17 | -1124 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_increased` | 20163 | 21028 | +865 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 32720 | 32018 | -702 |
+| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 40960 | 41509 | +549 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_decreased` | 48418 | 47955 | -463 |
+| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 22859 | 23317 | +458 |
+| AS6823 | TR-3C1B-TELEKOM - 3C1B Telekomunikasyon ve Internet Hiz. San. ve Tic. A.S., TR | TR | `evidence_decreased` | 478 | 43 | -435 |
+| AS131279 | STAR-KP - Ryugyong-dong, KP | KP | `evidence_increased` | 280 | 648 | +368 |
+| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_decreased` | 116171 | 115807 | -364 |
+| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_decreased` | 7906 | 7554 | -352 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 500192 | 500531 | +339 |
+| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3424 | 3091 | -333 |
+| AS151858 | INTERDIGI-VN - INTERDIGI JOINT STOCK COMPANY, VN | VN | `evidence_increased` | 355 | 669 | +314 |
+| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_decreased` | 6008 | 5696 | -312 |
+| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | DE | `evidence_decreased` | 456 | 153 | -303 |
+| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_increased` | 144 | 438 | +294 |
+| AS32613 | IWEB-AS - Leaseweb Canada Inc., CA | CA | `evidence_decreased` | 751 | 459 | -292 |
+| AS39690 | Digital-Network - DIGITAL NETWORK S.R.L., MD | RU | `risk_level_changed` | 100 | 391 | +291 |
+| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_increased` | 5860 | 6146 | +286 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
