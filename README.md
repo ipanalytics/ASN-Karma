@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-08T15:58:23Z`_
+_Last dataset build: `2026-12-09T18:28:36Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-08T15:58:23Z`_
+_Last updated: `2026-12-09T18:28:36Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 100329 | 75003 | -25326 |
-| AS43966 | ITREGION-AS - OOO _IT-Region_, RU | RU | `risk_level_changed` | 5 | 3177 | +3172 |
-| AS62874 | WEB2OBJECTS - Web2Objects LLC, US | US | `evidence_increased` | 1430 | 2949 | +1519 |
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 24834 | 26186 | +1352 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77162 | 75976 | -1186 |
-| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_decreased` | 10530 | 9346 | -1184 |
-| AS6205 | HizliNet-Teknoloji - HizliNet Teknoloji A.S., TR | TR | `evidence_decreased` | 1141 | 17 | -1124 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_increased` | 20163 | 21028 | +865 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 32720 | 32018 | -702 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 40960 | 41509 | +549 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_decreased` | 48418 | 47955 | -463 |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 22859 | 23317 | +458 |
-| AS6823 | TR-3C1B-TELEKOM - 3C1B Telekomunikasyon ve Internet Hiz. San. ve Tic. A.S., TR | TR | `evidence_decreased` | 478 | 43 | -435 |
-| AS131279 | STAR-KP - Ryugyong-dong, KP | KP | `evidence_increased` | 280 | 648 | +368 |
-| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_decreased` | 116171 | 115807 | -364 |
-| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_decreased` | 7906 | 7554 | -352 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 500192 | 500531 | +339 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3424 | 3091 | -333 |
-| AS151858 | INTERDIGI-VN - INTERDIGI JOINT STOCK COMPANY, VN | VN | `evidence_increased` | 355 | 669 | +314 |
-| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_decreased` | 6008 | 5696 | -312 |
-| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | DE | `evidence_decreased` | 456 | 153 | -303 |
-| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_increased` | 144 | 438 | +294 |
-| AS32613 | IWEB-AS - Leaseweb Canada Inc., CA | CA | `evidence_decreased` | 751 | 459 | -292 |
-| AS39690 | Digital-Network - DIGITAL NETWORK S.R.L., MD | RU | `risk_level_changed` | 100 | 391 | +291 |
-| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_increased` | 5860 | 6146 | +286 |
+| AS6079 | RCN-AS - RCN, US | US | `evidence_decreased` | 29120 | 25137 | -3983 |
+| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 13307 | 17166 | +3859 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 75976 | 77385 | +1409 |
+| AS44704 | X5-RETAIL-GROUP-AS - Perekrestok-2000 LLC, RU | RU | `evidence_increased` | 6 | 1270 | +1264 |
+| AS20473 | AS-VULTR - The Constant Company, LLC, US | US | `evidence_decreased` | 23333 | 22223 | -1110 |
+| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 41509 | 42265 | +756 |
+| AS43515 | YOUTUBE - Google Ireland Limited, IE | US | `evidence_decreased` | 2741 | 2046 | -695 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 32018 | 31346 | -672 |
+| AS15169 | GOOGLE - Google LLC, US | US | `evidence_increased` | 2505 | 3116 | +611 |
+| AS10439 | CARINET - CariNet, Inc., US | US | `evidence_increased` | 3806 | 4310 | +504 |
+| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 23317 | 23726 | +409 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 123519 | 123111 | -408 |
+| AS54600 | PEG-SV - PEG TECH INC, US | US | `evidence_decreased` | 837 | 511 | -326 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 21028 | 20705 | -323 |
+| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_decreased` | 7554 | 7253 | -301 |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 26186 | 26464 | +278 |
+| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_increased` | 6146 | 6377 | +231 |
+| AS218653 | IBOU-SEARCH-ENGINE - BABBAR SAS, FR | FR | `evidence_increased` | 49 | 277 | +228 |
+| AS398823 | PEG-LA - PEG TECH INC, US | US | `evidence_decreased` | 265 | 41 | -224 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 170379 | 170595 | +216 |
+| AS59651 | AS-QualityNetwork - Alex Largman, IL | HK | `evidence_increased` | 3689 | 3890 | +201 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 75003 | 74804 | -199 |
+| AS6939 | HURRICANE - Hurricane Electric LLC, US | US | `evidence_decreased` | 2701 | 2510 | -191 |
+| AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN | US | `evidence_increased` | 41580 | 41763 | +183 |
+| AS135905 | VNPT-AS-VN - VIETNAM POSTS AND TELECOMMUNICATIONS GROUP, VN | VN | `evidence_increased` | 4689 | 4854 | +165 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
