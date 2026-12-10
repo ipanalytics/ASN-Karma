@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-09T18:28:36Z`_
+_Last dataset build: `2026-12-10T20:16:38Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-09T18:28:36Z`_
+_Last updated: `2026-12-10T20:16:38Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS6079 | RCN-AS - RCN, US | US | `evidence_decreased` | 29120 | 25137 | -3983 |
-| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 13307 | 17166 | +3859 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 75976 | 77385 | +1409 |
-| AS44704 | X5-RETAIL-GROUP-AS - Perekrestok-2000 LLC, RU | RU | `evidence_increased` | 6 | 1270 | +1264 |
-| AS20473 | AS-VULTR - The Constant Company, LLC, US | US | `evidence_decreased` | 23333 | 22223 | -1110 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 41509 | 42265 | +756 |
-| AS43515 | YOUTUBE - Google Ireland Limited, IE | US | `evidence_decreased` | 2741 | 2046 | -695 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 32018 | 31346 | -672 |
-| AS15169 | GOOGLE - Google LLC, US | US | `evidence_increased` | 2505 | 3116 | +611 |
-| AS10439 | CARINET - CariNet, Inc., US | US | `evidence_increased` | 3806 | 4310 | +504 |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 23317 | 23726 | +409 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 123519 | 123111 | -408 |
-| AS54600 | PEG-SV - PEG TECH INC, US | US | `evidence_decreased` | 837 | 511 | -326 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc., US | US | `evidence_decreased` | 21028 | 20705 | -323 |
-| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_decreased` | 7554 | 7253 | -301 |
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 26186 | 26464 | +278 |
-| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_increased` | 6146 | 6377 | +231 |
-| AS218653 | IBOU-SEARCH-ENGINE - BABBAR SAS, FR | FR | `evidence_increased` | 49 | 277 | +228 |
-| AS398823 | PEG-LA - PEG TECH INC, US | US | `evidence_decreased` | 265 | 41 | -224 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 170379 | 170595 | +216 |
-| AS59651 | AS-QualityNetwork - Alex Largman, IL | HK | `evidence_increased` | 3689 | 3890 | +201 |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 75003 | 74804 | -199 |
-| AS6939 | HURRICANE - Hurricane Electric LLC, US | US | `evidence_decreased` | 2701 | 2510 | -191 |
-| AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN | US | `evidence_increased` | 41580 | 41763 | +183 |
-| AS135905 | VNPT-AS-VN - VIETNAM POSTS AND TELECOMMUNICATIONS GROUP, VN | VN | `evidence_increased` | 4689 | 4854 | +165 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 123111 | 125134 | +2023 |
+| AS30860 | YURTEH-AS - Virtual Systems LLC, UA | GB | `evidence_increased` | 1257 | 2217 | +960 |
+| AS7922 | COMCAST-7922 - Comcast Cable Communications, LLC, US | US | `evidence_decreased` | 9637 | 9164 | -473 |
+| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_decreased` | 439 | 23 | -416 |
+| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 2026 | 1633 | -393 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 74804 | 74422 | -382 |
+| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_decreased` | 6377 | 6061 | -316 |
+| AS214483 | FIBERPOWER-AS - FiberPower LLC, US | US | `evidence_decreased` | 1573 | 1294 | -279 |
+| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 115792 | 116063 | +271 |
+| AS7018 | ATT-INTERNET4 - AT&T Enterprises, LLC, US | US | `evidence_decreased` | 3802 | 3555 | -247 |
+| AS206264 | AMARUTU-TECHNOLOGY - Amarutu Technology Ltd, SC | SC | `evidence_decreased` | 533 | 287 | -246 |
+| AS50360 | TAMATIYA-AS - Tamatiya EOOD, BG | BG | `evidence_increased` | 261 | 497 | +236 |
+| AS10617 | AS10617 - SION S.A, AR | AR | `evidence_increased` | 664 | 865 | +201 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_increased` | 20705 | 20904 | +199 |
+| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 42265 | 42463 | +198 |
+| AS9465 | AGOTOZPTELTD-AS-AP - AGOTOZ PTE. LTD., SG | SC | `evidence_increased` | 69 | 256 | +187 |
+| AS197854 | EISENIA-AS - Eisenia AB, SE | NL | `evidence_increased` | 70 | 254 | +184 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 31346 | 31162 | -184 |
+| AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN | US | `evidence_increased` | 41763 | 41945 | +182 |
+| AS12389 | ROSTELECOM-AS - PJSC Rostelecom, RU | RU | `evidence_decreased` | 22175 | 21997 | -178 |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 26464 | 26640 | +176 |
+| AS49870 | AS49870-BV - Alsycon B.V., NL | SC | `evidence_increased` | 289 | 460 | +171 |
+| AS11878 | TZULO - tzulo, inc., US | US | `evidence_decreased` | 3931 | 3768 | -163 |
+| AS213388 | IIC-AS - IIC RAIL LIMITED, GB | DE | `evidence_increased` | 98 | 256 | +158 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77385 | 77232 | -153 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
