@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-10T20:16:38Z`_
+_Last dataset build: `2026-12-11T21:28:32Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-10T20:16:38Z`_
+_Last updated: `2026-12-11T21:28:32Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 123111 | 125134 | +2023 |
-| AS30860 | YURTEH-AS - Virtual Systems LLC, UA | GB | `evidence_increased` | 1257 | 2217 | +960 |
-| AS7922 | COMCAST-7922 - Comcast Cable Communications, LLC, US | US | `evidence_decreased` | 9637 | 9164 | -473 |
-| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_decreased` | 439 | 23 | -416 |
-| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 2026 | 1633 | -393 |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 74804 | 74422 | -382 |
-| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_decreased` | 6377 | 6061 | -316 |
-| AS214483 | FIBERPOWER-AS - FiberPower LLC, US | US | `evidence_decreased` | 1573 | 1294 | -279 |
-| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 115792 | 116063 | +271 |
-| AS7018 | ATT-INTERNET4 - AT&T Enterprises, LLC, US | US | `evidence_decreased` | 3802 | 3555 | -247 |
-| AS206264 | AMARUTU-TECHNOLOGY - Amarutu Technology Ltd, SC | SC | `evidence_decreased` | 533 | 287 | -246 |
-| AS50360 | TAMATIYA-AS - Tamatiya EOOD, BG | BG | `evidence_increased` | 261 | 497 | +236 |
-| AS10617 | AS10617 - SION S.A, AR | AR | `evidence_increased` | 664 | 865 | +201 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_increased` | 20705 | 20904 | +199 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 42265 | 42463 | +198 |
-| AS9465 | AGOTOZPTELTD-AS-AP - AGOTOZ PTE. LTD., SG | SC | `evidence_increased` | 69 | 256 | +187 |
-| AS197854 | EISENIA-AS - Eisenia AB, SE | NL | `evidence_increased` | 70 | 254 | +184 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 31346 | 31162 | -184 |
-| AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN | US | `evidence_increased` | 41763 | 41945 | +182 |
-| AS12389 | ROSTELECOM-AS - PJSC Rostelecom, RU | RU | `evidence_decreased` | 22175 | 21997 | -178 |
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 26464 | 26640 | +176 |
-| AS49870 | AS49870-BV - Alsycon B.V., NL | SC | `evidence_increased` | 289 | 460 | +171 |
-| AS11878 | TZULO - tzulo, inc., US | US | `evidence_decreased` | 3931 | 3768 | -163 |
-| AS213388 | IIC-AS - IIC RAIL LIMITED, GB | DE | `evidence_increased` | 98 | 256 | +158 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77385 | 77232 | -153 |
+| AS62874 | WEB2OBJECTS - Web2Objects LLC, US | US | `evidence_decreased` | 2912 | 1372 | -1540 |
+| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 1633 | 705 | -928 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77232 | 76341 | -891 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 31162 | 30533 | -629 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 125134 | 124571 | -563 |
+| AS10439 | CARINET - CariNet, Inc., US | US | `evidence_decreased` | 4314 | 3814 | -500 |
+| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_increased` | 23 | 471 | +448 |
+| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 23711 | 24129 | +418 |
+| AS61317 | ASDETUK - Hivelocity LLC, US | AE | `evidence_decreased` | 1123 | 738 | -385 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 170725 | 170371 | -354 |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 26640 | 26984 | +344 |
+| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_increased` | 7919 | 8253 | +334 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_increased` | 20904 | 21210 | +306 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 47858 | 48153 | +295 |
+| AS16276 | OVH - OVH SAS, FR | FR | `evidence_decreased` | 42463 | 42168 | -295 |
+| AS214483 | FIBERPOWER-AS - FiberPower LLC, US | US | `evidence_increased` | 1294 | 1573 | +279 |
+| AS55836 | RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN | IN | `evidence_increased` | 4440 | 4717 | +277 |
+| AS206264 | AMARUTU-TECHNOLOGY - Amarutu Technology Ltd, SC | SC | `evidence_increased` | 287 | 533 | +246 |
+| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN | CN | `evidence_increased` | 18777 | 18983 | +206 |
+| AS49813 | Innova - Innova Solutions FZ LLC, AE | AE | `risk_level_changed` | 1 | 200 | +199 |
+| AS140292 | CHINATELECOM-JIANGSU-SUZHOU-5G-NETWORK - CHINATELECOM Jiangsu province Suzhou 5G network, CN | CN | `evidence_increased` | 2440 | 2624 | +184 |
+| AS47154 | HUSAM-Network - HUSAM A. H. HIJAZI, PS | HK | `evidence_increased` | 75 | 256 | +181 |
+| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 116063 | 116235 | +172 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 500605 | 500777 | +172 |
+| AS208172 | PV-HOSTED - Proton AG, CH | CH | `evidence_decreased` | 447 | 288 | -159 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
