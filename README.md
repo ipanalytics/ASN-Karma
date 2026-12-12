@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-11T21:28:32Z`_
+_Last dataset build: `2026-12-12T20:09:38Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-11T21:28:32Z`_
+_Last updated: `2026-12-12T20:09:38Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS62874 | WEB2OBJECTS - Web2Objects LLC, US | US | `evidence_decreased` | 2912 | 1372 | -1540 |
-| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 1633 | 705 | -928 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77232 | 76341 | -891 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 31162 | 30533 | -629 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 125134 | 124571 | -563 |
-| AS10439 | CARINET - CariNet, Inc., US | US | `evidence_decreased` | 4314 | 3814 | -500 |
-| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_increased` | 23 | 471 | +448 |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 23711 | 24129 | +418 |
-| AS61317 | ASDETUK - Hivelocity LLC, US | AE | `evidence_decreased` | 1123 | 738 | -385 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 170725 | 170371 | -354 |
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 26640 | 26984 | +344 |
-| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_increased` | 7919 | 8253 | +334 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_increased` | 20904 | 21210 | +306 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 47858 | 48153 | +295 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_decreased` | 42463 | 42168 | -295 |
-| AS214483 | FIBERPOWER-AS - FiberPower LLC, US | US | `evidence_increased` | 1294 | 1573 | +279 |
-| AS55836 | RELIANCEJIO-IN - Reliance Jio Infocomm Limited, IN | IN | `evidence_increased` | 4440 | 4717 | +277 |
-| AS206264 | AMARUTU-TECHNOLOGY - Amarutu Technology Ltd, SC | SC | `evidence_increased` | 287 | 533 | +246 |
-| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN | CN | `evidence_increased` | 18777 | 18983 | +206 |
-| AS49813 | Innova - Innova Solutions FZ LLC, AE | AE | `risk_level_changed` | 1 | 200 | +199 |
-| AS140292 | CHINATELECOM-JIANGSU-SUZHOU-5G-NETWORK - CHINATELECOM Jiangsu province Suzhou 5G network, CN | CN | `evidence_increased` | 2440 | 2624 | +184 |
-| AS47154 | HUSAM-Network - HUSAM A. H. HIJAZI, PS | HK | `evidence_increased` | 75 | 256 | +181 |
-| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 116063 | 116235 | +172 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 500605 | 500777 | +172 |
-| AS208172 | PV-HOSTED - Proton AG, CH | CH | `evidence_decreased` | 447 | 288 | -159 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_decreased` | 500777 | 498245 | -2532 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 124571 | 122912 | -1659 |
+| AS13335 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_decreased` | 5727 | 4414 | -1313 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76341 | 77507 | +1166 |
+| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 74533 | 73659 | -874 |
+| AS14789 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_decreased` | 690 | 35 | -655 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 30533 | 29923 | -610 |
+| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 3223 | 3753 | +530 |
+| AS35598 | INETCOM - INETCOM CARRIER LLC, RU | RU | `evidence_increased` | 46 | 562 | +516 |
+| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 24129 | 24565 | +436 |
+| AS54600 | PEG-SV - PEG TECH INC, US | US | `evidence_increased` | 513 | 862 | +349 |
+| AS9121 | TTNet - Turk Telekomunikasyon Anonim Sirketi, TR | TR | `evidence_increased` | 2706 | 3039 | +333 |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 26984 | 27314 | +330 |
+| AS47331 | TTNET - TTNet A.S., TR | TR | `evidence_decreased` | 2676 | 2351 | -325 |
+| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | US | `evidence_increased` | 157 | 463 | +306 |
+| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN | CN | `evidence_increased` | 18983 | 19233 | +250 |
+| AS50360 | TAMATIYA-AS - Tamatiya EOOD, BG | BG | `evidence_decreased` | 499 | 252 | -247 |
+| AS138415 | YANCYLIMITED-AS-HK - Yancy Limited, HK | SC | `evidence_increased` | 340 | 564 | +224 |
+| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_decreased` | 8253 | 8035 | -218 |
+| AS209 | CENTURYLINK-US-LEGACY-QWEST - CenturyLink Communications, LLC, US | US | `evidence_increased` | 597 | 814 | +217 |
+| AS403092 | HOSTRAM - HOSTRAM LLC, US | GB | `risk_level_changed` | 58 | 256 | +198 |
+| AS3356 | LEVEL3 - Level 3 Parent, LLC, US | US | `evidence_decreased` | 4178 | 3984 | -194 |
+| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 705 | 515 | -190 |
+| AS49870 | AS49870-BV - Alsycon B.V., NL | SC | `evidence_decreased` | 464 | 298 | -166 |
+| AS213388 | IIC-AS - IIC RAIL LIMITED, GB | DE | `evidence_decreased` | 256 | 96 | -160 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
