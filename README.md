@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-12T20:09:38Z`_
+_Last dataset build: `2026-12-13T19:32:05Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-12T20:09:38Z`_
+_Last updated: `2026-12-13T19:32:05Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_decreased` | 500777 | 498245 | -2532 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 124571 | 122912 | -1659 |
-| AS13335 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_decreased` | 5727 | 4414 | -1313 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76341 | 77507 | +1166 |
-| AS396982 | GOOGLE-CLOUD-PLATFORM - Google LLC, US | US | `evidence_decreased` | 74533 | 73659 | -874 |
-| AS14789 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_decreased` | 690 | 35 | -655 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 30533 | 29923 | -610 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 3223 | 3753 | +530 |
-| AS35598 | INETCOM - INETCOM CARRIER LLC, RU | RU | `evidence_increased` | 46 | 562 | +516 |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 24129 | 24565 | +436 |
-| AS54600 | PEG-SV - PEG TECH INC, US | US | `evidence_increased` | 513 | 862 | +349 |
-| AS9121 | TTNet - Turk Telekomunikasyon Anonim Sirketi, TR | TR | `evidence_increased` | 2706 | 3039 | +333 |
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN | SG | `evidence_increased` | 26984 | 27314 | +330 |
-| AS47331 | TTNET - TTNet A.S., TR | TR | `evidence_decreased` | 2676 | 2351 | -325 |
-| AS198967 | BITel-Gesellschaft-fuer-Telekommunikation-AS - BITel Gesellschaft fuer Telekommunikation mbH, DE | US | `evidence_increased` | 157 | 463 | +306 |
-| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited, CN | CN | `evidence_increased` | 18983 | 19233 | +250 |
-| AS50360 | TAMATIYA-AS - Tamatiya EOOD, BG | BG | `evidence_decreased` | 499 | 252 | -247 |
-| AS138415 | YANCYLIMITED-AS-HK - Yancy Limited, HK | SC | `evidence_increased` | 340 | 564 | +224 |
-| AS24560 | AIRTELBROADBAND-AS-AP - Bharti Airtel Ltd., Telemedia Services, IN | IN | `evidence_decreased` | 8253 | 8035 | -218 |
-| AS209 | CENTURYLINK-US-LEGACY-QWEST - CenturyLink Communications, LLC, US | US | `evidence_increased` | 597 | 814 | +217 |
-| AS403092 | HOSTRAM - HOSTRAM LLC, US | GB | `risk_level_changed` | 58 | 256 | +198 |
-| AS3356 | LEVEL3 - Level 3 Parent, LLC, US | US | `evidence_decreased` | 4178 | 3984 | -194 |
-| AS7029 | WINDSTREAM - Windstream Communications LLC, US | US | `evidence_decreased` | 705 | 515 | -190 |
-| AS49870 | AS49870-BV - Alsycon B.V., NL | SC | `evidence_decreased` | 464 | 298 | -166 |
-| AS213388 | IIC-AS - IIC RAIL LIMITED, GB | DE | `evidence_decreased` | 256 | 96 | -160 |
+| AS5065 | BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications, US | US | `evidence_increased` | 2071 | 10330 | +8259 |
+| AS55286 | SERVER-MANIA - B2 Net Solutions Inc., US | US | `evidence_increased` | 3849 | 10502 | +6653 |
+| AS64267 | AS-SPRIOUS - Sprious LLC, US | US | `evidence_increased` | 3569 | 8414 | +4845 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_increased` | 28019 | 32577 | +4558 |
+| AS399073 | TBB-ASN - BUNNY TECHNOLOGY LLC, US | US | `evidence_increased` | 757 | 5300 | +4543 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_increased` | 29923 | 34143 | +4220 |
+| AS54600 | PEG-SV - PEG TECH INC, US | US | `evidence_increased` | 862 | 3815 | +2953 |
+| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_increased` | 7171 | 9929 | +2758 |
+| AS20473 | AS-VULTR - The Constant Company, LLC, US | US | `evidence_increased` | 22260 | 24576 | +2316 |
+| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED, HK | US | `evidence_increased` | 2271 | 3791 | +1520 |
+| AS199585 | TELNET - TELNET Ropczyce Sp. z o.o., PL | PL | `risk_level_changed` | 73 | 1582 | +1509 |
+| AS147049 | PACKETHUBSA-AS-AP - PacketHub S.A., AU | PA | `evidence_increased` | 183 | 1559 | +1376 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 170367 | 171607 | +1240 |
+| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_increased` | 9318 | 10541 | +1223 |
+| AS20001 | TWC-20001-PACWEST - Charter Communications LLC, US | US | `evidence_increased` | 5391 | 6564 | +1173 |
+| AS30058 | FDCSERVERS - FDCservers.net, US | US | `evidence_increased` | 3791 | 4957 | +1166 |
+| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_increased` | 6038 | 7054 | +1016 |
+| AS141039 | PACKETHUBSA-AS-AP - PacketHub S.A., PA | PA | `risk_level_changed` | 31 | 977 | +946 |
+| AS397630 | AS-BLAZINGSEO - Blazing SEO, LLC, US | US | `evidence_increased` | 3424 | 4303 | +879 |
+| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 24565 | 25372 | +807 |
+| AS207137 | PACKETHUBSA - PacketHub S.A., PA | PA | `evidence_increased` | 70 | 809 | +739 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 122912 | 123592 | +680 |
+| AS46516 | GLOBEIX - HostRoyale LLC, US | US | `evidence_increased` | 74 | 717 | +643 |
+| AS131279 | STAR-KP - Ryugyong-dong, KP | KP | `risk_level_changed` | 691 | 53 | -638 |
+| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3753 | 3164 | -589 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
