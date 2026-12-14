@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-13T19:32:05Z`_
+_Last dataset build: `2026-12-14T21:41:41Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-13T19:32:05Z`_
+_Last updated: `2026-12-14T21:41:41Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS5065 | BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications, US | US | `evidence_increased` | 2071 | 10330 | +8259 |
-| AS55286 | SERVER-MANIA - B2 Net Solutions Inc., US | US | `evidence_increased` | 3849 | 10502 | +6653 |
-| AS64267 | AS-SPRIOUS - Sprious LLC, US | US | `evidence_increased` | 3569 | 8414 | +4845 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_increased` | 28019 | 32577 | +4558 |
-| AS399073 | TBB-ASN - BUNNY TECHNOLOGY LLC, US | US | `evidence_increased` | 757 | 5300 | +4543 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_increased` | 29923 | 34143 | +4220 |
-| AS54600 | PEG-SV - PEG TECH INC, US | US | `evidence_increased` | 862 | 3815 | +2953 |
-| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_increased` | 7171 | 9929 | +2758 |
-| AS20473 | AS-VULTR - The Constant Company, LLC, US | US | `evidence_increased` | 22260 | 24576 | +2316 |
-| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED, HK | US | `evidence_increased` | 2271 | 3791 | +1520 |
-| AS199585 | TELNET - TELNET Ropczyce Sp. z o.o., PL | PL | `risk_level_changed` | 73 | 1582 | +1509 |
-| AS147049 | PACKETHUBSA-AS-AP - PacketHub S.A., AU | PA | `evidence_increased` | 183 | 1559 | +1376 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 170367 | 171607 | +1240 |
-| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_increased` | 9318 | 10541 | +1223 |
-| AS20001 | TWC-20001-PACWEST - Charter Communications LLC, US | US | `evidence_increased` | 5391 | 6564 | +1173 |
-| AS30058 | FDCSERVERS - FDCservers.net, US | US | `evidence_increased` | 3791 | 4957 | +1166 |
-| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_increased` | 6038 | 7054 | +1016 |
-| AS141039 | PACKETHUBSA-AS-AP - PacketHub S.A., PA | PA | `risk_level_changed` | 31 | 977 | +946 |
-| AS397630 | AS-BLAZINGSEO - Blazing SEO, LLC, US | US | `evidence_increased` | 3424 | 4303 | +879 |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 24565 | 25372 | +807 |
-| AS207137 | PACKETHUBSA - PacketHub S.A., PA | PA | `evidence_increased` | 70 | 809 | +739 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 122912 | 123592 | +680 |
-| AS46516 | GLOBEIX - HostRoyale LLC, US | US | `evidence_increased` | 74 | 717 | +643 |
-| AS131279 | STAR-KP - Ryugyong-dong, KP | KP | `risk_level_changed` | 691 | 53 | -638 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_decreased` | 3753 | 3164 | -589 |
+| AS5065 | BUNNY-COMMUNICATIONS-GLOBAL - Bunny Communications, US | US | `evidence_decreased` | 10330 | 2199 | -8131 |
+| AS55286 | SERVER-MANIA - B2 Net Solutions Inc., US | US | `evidence_decreased` | 10502 | 3793 | -6709 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 34143 | 28108 | -6035 |
+| AS64267 | AS-SPRIOUS - Sprious LLC, US | US | `evidence_decreased` | 8414 | 3644 | -4770 |
+| AS399073 | TBB-ASN - BUNNY TECHNOLOGY LLC, US | US | `evidence_decreased` | 5300 | 772 | -4528 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 32577 | 28181 | -4396 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 123592 | 119446 | -4146 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 171607 | 168152 | -3455 |
+| AS218916 | FIOD - Fiscale Inlichtingen en Opsporingsdienst (FIOD), NL | NL | `risk_level_changed` | 1 | 3063 | +3062 |
+| AS54600 | PEG-SV - PEG TECH INC, US | US | `evidence_decreased` | 3815 | 864 | -2951 |
+| AS200373 | Drei-K-Tech-GmbH - 3xK Tech GmbH, DE | DE | `evidence_decreased` | 9929 | 7254 | -2675 |
+| AS271899 | AS271899 - GIGAPOP, C.A., VE | US | `evidence_increased` | 1110 | 3541 | +2431 |
+| AS20473 | AS-VULTR - The Constant Company, LLC, US | US | `evidence_decreased` | 24576 | 22305 | -2271 |
+| AS147049 | PACKETHUBSA-AS-AP - PacketHub S.A., AU | PA | `evidence_decreased` | 1559 | 169 | -1390 |
+| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_decreased` | 10541 | 9234 | -1307 |
+| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_decreased` | 77557 | 76336 | -1221 |
+| AS20001 | TWC-20001-PACWEST - Charter Communications LLC, US | US | `evidence_decreased` | 6564 | 5389 | -1175 |
+| AS30058 | FDCSERVERS - FDCservers.net, US | US | `evidence_decreased` | 4957 | 3842 | -1115 |
+| AS10620 | AS10620 - Telmex Colombia S.A., CO | CO | `evidence_increased` | 1352 | 2321 | +969 |
+| AS141039 | PACKETHUBSA-AS-AP - PacketHub S.A., PA | PA | `risk_level_changed` | 977 | 36 | -941 |
+| AS150862 | MAYTINHVPSTTT-VN - VPSTTT COMPUTER COMPANY LIMITED, VN | VN | `evidence_increased` | 413 | 1267 | +854 |
+| AS25369 | BANDWIDTH-AS - Hydra Communications Ltd, GB | GB | `evidence_decreased` | 7054 | 6214 | -840 |
+| AS397630 | AS-BLAZINGSEO - Blazing SEO, LLC, US | US | `evidence_decreased` | 4303 | 3509 | -794 |
+| AS207137 | PACKETHUBSA - PacketHub S.A., PA | PA | `evidence_decreased` | 809 | 63 | -746 |
+| AS46516 | GLOBEIX - HostRoyale LLC, US | US | `evidence_decreased` | 717 | 74 | -643 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
