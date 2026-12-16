@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-16T00:46:39Z`_
+_Last dataset build: `2026-12-16T15:39:43Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,7 +209,7 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-16T00:46:39Z`_
+_Last updated: `2026-12-16T15:39:43Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
@@ -217,9 +217,12 @@ _Last updated: `2026-12-16T00:46:39Z`_
 | AS43966 | ITREGION-AS - OOO _IT-Region_, RU | RU | `risk_level_changed` | 3177 | 1020 | -2157 |
 | AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 119446 | 120814 | +1368 |
 | AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76336 | 77460 | +1124 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168152 | 168978 | +826 |
 | AS199739 | Earthlink-DMCC-IQ - Earthlink Telecommunications Equipment Trading & Services DMCC, AE | AE | `evidence_decreased` | 1211 | 475 | -736 |
 | AS984 | OWS-NETWORK - OCTOPUS WEB SOLUTION INC, US | US | `evidence_decreased` | 3783 | 3100 | -683 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168152 | 168819 | +667 |
+| AS20001 | TWC-20001-PACWEST - Charter Communications LLC, US | US | `evidence_decreased` | 5389 | 4820 | -569 |
+| AS62240 | Clouvider - Clouvider Limited, GB | GB | `evidence_decreased` | 9205 | 8638 | -567 |
+| AS218105 | EXPRESS - Express Technologies Ltd, VG | US | `new_asn` | 0 | 513 | +513 |
 | AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 28108 | 27630 | -478 |
 | AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 25784 | 26175 | +391 |
 | AS10617 | AS10617 - SION S.A, AR | AR | `evidence_increased` | 1847 | 2237 | +390 |
@@ -227,17 +230,14 @@ _Last updated: `2026-12-16T00:46:39Z`_
 | AS13789 | INTERNAP-BLK3 - Unitas Global, US | US | `risk_level_changed` | 18 | 379 | +361 |
 | AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 3623 | 3934 | +311 |
 | AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 42557 | 42852 | +295 |
+| AS152605 | ZCOMNETWORKS-AS-AP - Z COM NETWORKS, PK | PK | `evidence_decreased` | 488 | 195 | -293 |
 | AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 116876 | 117165 | +289 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18931 | 19219 | +288 |
 | AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 48105 | 48373 | +268 |
 | AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN | US | `evidence_increased` | 42092 | 42358 | +266 |
 | AS57976 | BLIZZARD - Blizzard Entertainment, Inc, US | US | `risk_level_changed` | 11 | 267 | +256 |
 | AS395432 | HI-305-395432 - HYAS, CA | CA | `new_asn` | 0 | 255 | +255 |
 | AS62293 | URALCHEM-AS - Uralchem, JSC, RU | RU | `evidence_increased` | 254 | 508 | +254 |
-| AS211607 | RECORDEDFUTURE - Securitytrails, LLC, US | US | `evidence_increased` | 21 | 267 | +246 |
-| AS152605 | ZCOMNETWORKS-AS-AP - Z COM NETWORKS, PK | PK | `evidence_decreased` | 488 | 244 | -244 |
-| AS21859 | ZEN-ECN - Zenlayer Inc, US | US | `evidence_decreased` | 6922 | 6687 | -235 |
-| AS59651 | AS-QualityNetwork - Alex Largman, IL | HK | `evidence_increased` | 3669 | 3903 | +234 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 498913 | 499146 | +233 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
