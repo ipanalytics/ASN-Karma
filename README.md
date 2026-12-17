@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-16T15:39:43Z`_
+_Last dataset build: `2026-12-17T11:16:41Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-16T15:39:43Z`_
+_Last updated: `2026-12-17T11:16:41Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS8636 | MAXNET - MAXnet Systems Ltd., RU | RU | `evidence_decreased` | 2994 | 27 | -2967 |
-| AS43966 | ITREGION-AS - OOO _IT-Region_, RU | RU | `risk_level_changed` | 3177 | 1020 | -2157 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 119446 | 120814 | +1368 |
-| AS4134 | CHINANET-BACKBONE - No.31,Jin-rong Street, CN | CN | `evidence_increased` | 76336 | 77460 | +1124 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168152 | 168978 | +826 |
-| AS199739 | Earthlink-DMCC-IQ - Earthlink Telecommunications Equipment Trading & Services DMCC, AE | AE | `evidence_decreased` | 1211 | 475 | -736 |
-| AS984 | OWS-NETWORK - OCTOPUS WEB SOLUTION INC, US | US | `evidence_decreased` | 3783 | 3100 | -683 |
-| AS20001 | TWC-20001-PACWEST - Charter Communications LLC, US | US | `evidence_decreased` | 5389 | 4820 | -569 |
-| AS62240 | Clouvider - Clouvider Limited, GB | GB | `evidence_decreased` | 9205 | 8638 | -567 |
-| AS218105 | EXPRESS - Express Technologies Ltd, VG | US | `new_asn` | 0 | 513 | +513 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 28108 | 27630 | -478 |
-| AS13285 | OPALTELECOM-AS - Telecomms Remainco Limited, GB | GB | `evidence_increased` | 25784 | 26175 | +391 |
-| AS10617 | AS10617 - SION S.A, AR | AR | `evidence_increased` | 1847 | 2237 | +390 |
-| AS3209 | VODANET - Vodafone GmbH, DE | DE | `evidence_increased` | 1838 | 2219 | +381 |
-| AS13789 | INTERNAP-BLK3 - Unitas Global, US | US | `risk_level_changed` | 18 | 379 | +361 |
-| AS3320 | DTAG - Deutsche Telekom AG, DE | DE | `evidence_increased` | 3623 | 3934 | +311 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 42557 | 42852 | +295 |
-| AS152605 | ZCOMNETWORKS-AS-AP - Z COM NETWORKS, PK | PK | `evidence_decreased` | 488 | 195 | -293 |
-| AS14618 | AMAZON-AES - Amazon.com, Inc., US | US | `evidence_increased` | 116876 | 117165 | +289 |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18931 | 19219 | +288 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_increased` | 48105 | 48373 | +268 |
-| AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN | US | `evidence_increased` | 42092 | 42358 | +266 |
-| AS57976 | BLIZZARD - Blizzard Entertainment, Inc, US | US | `risk_level_changed` | 11 | 267 | +256 |
-| AS395432 | HI-305-395432 - HYAS, CA | CA | `new_asn` | 0 | 255 | +255 |
-| AS62293 | URALCHEM-AS - Uralchem, JSC, RU | RU | `evidence_increased` | 254 | 508 | +254 |
+| AS62240 | Clouvider - Clouvider Limited, GB | GB | `evidence_decreased` | 8638 | 5841 | -2797 |
+| AS218105 | EXPRESS - Express Technologies Ltd, VG | NL | `evidence_increased` | 513 | 3310 | +2797 |
+| AS9121 | TTNet - Turk Telekomunikasyon Anonim Sirketi, TR | TR | `evidence_increased` | 3151 | 5277 | +2126 |
+| AS47331 | TTNET - TTNet A.S., TR | TR | `evidence_decreased` | 2302 | 176 | -2126 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_decreased` | 19219 | 18861 | -358 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_increased` | 20496 | 20832 | +336 |
+| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 27630 | 27354 | -276 |
+| AS34984 | TELLCOM-AS - Superonline Iletisim Hizmetleri A.S., TR | TR | `evidence_decreased` | 2606 | 2351 | -255 |
+| AS270207 | AS270207 - MULTICARRIER JE S. DE R.L. DE C.V., MX | US | `evidence_decreased` | 611 | 392 | -219 |
+| AS20473 | AS-VULTR - The Constant Company, LLC, US | US | `evidence_increased` | 22347 | 22563 | +216 |
+| AS132817 | DZCRD-AS-AP - DZCRD Networks Ltd, BD | BD | `evidence_increased` | 1429 | 1635 | +206 |
+| AS209378 | INIOS-AS - Inios Oy, FI | FI | `risk_level_changed` | 206 | 5 | -201 |
+| AS218721 | HSTX - HOSTOX GROUP S.R.L., RO | AE | `evidence_increased` | 163 | 352 | +189 |
+| AS17497 | LGHL-AS-AP - Liasail Global Hongkong Limited, HK | SC | `evidence_decreased` | 8236 | 8086 | -150 |
+| AS984 | OWS-NETWORK - OCTOPUS WEB SOLUTION INC, US | US | `evidence_increased` | 3100 | 3225 | +125 |
+| AS131275 | LBPL-AS-AP - Logon Broadband Pvt. Limited, PK | PK | `evidence_increased` | 160 | 280 | +120 |
+| AS401696 | COGNETCLOUD - cognetcloud INC, US | HK | `evidence_decreased` | 1308 | 1197 | -111 |
+| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_increased` | 1018 | 1129 | +111 |
+| AS147281 | LUCKYNET-AS-IN - Luckynet9 Private Limited, IN | AE | `evidence_decreased` | 386 | 298 | -88 |
+| AS137410 | MDMSL-AS-AP - MiM Digital Marketing Solution Ltd., BD | ES | `evidence_decreased` | 281 | 209 | -72 |
+| AS45758 | TTBP-AS-AP - Triple T Broadband Public Company Limited, TH | TH | `evidence_decreased` | 826 | 755 | -71 |
+| AS138524 | TTBP-AS-AP - Triple T Broadband Public Company Limited, TH | TH | `evidence_increased` | 869 | 940 | +71 |
+| AS21769 | AS-COLOAM - Colocation America Corporation, US | US | `evidence_increased` | 3265 | 3323 | +58 |
+| AS51852 | PLI-AS - Private Layer INC, PA | PA | `evidence_decreased` | 1218 | 1160 | -58 |
+| AS148978 | AAYAT-AS-AP - Aayat Host, BD | BD | `new_asn` | 0 | 43 | +43 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
