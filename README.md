@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-17T11:16:41Z`_
+_Last dataset build: `2026-12-18T10:49:13Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-17T11:16:41Z`_
+_Last updated: `2026-12-18T10:49:13Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS62240 | Clouvider - Clouvider Limited, GB | GB | `evidence_decreased` | 8638 | 5841 | -2797 |
-| AS218105 | EXPRESS - Express Technologies Ltd, VG | NL | `evidence_increased` | 513 | 3310 | +2797 |
-| AS9121 | TTNet - Turk Telekomunikasyon Anonim Sirketi, TR | TR | `evidence_increased` | 3151 | 5277 | +2126 |
-| AS47331 | TTNET - TTNet A.S., TR | TR | `evidence_decreased` | 2302 | 176 | -2126 |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_decreased` | 19219 | 18861 | -358 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_increased` | 20496 | 20832 | +336 |
-| AS203020 | HostRoyale - HostRoyale Technologies Pvt Ltd, IN | US | `evidence_decreased` | 27630 | 27354 | -276 |
-| AS34984 | TELLCOM-AS - Superonline Iletisim Hizmetleri A.S., TR | TR | `evidence_decreased` | 2606 | 2351 | -255 |
-| AS270207 | AS270207 - MULTICARRIER JE S. DE R.L. DE C.V., MX | US | `evidence_decreased` | 611 | 392 | -219 |
-| AS20473 | AS-VULTR - The Constant Company, LLC, US | US | `evidence_increased` | 22347 | 22563 | +216 |
-| AS132817 | DZCRD-AS-AP - DZCRD Networks Ltd, BD | BD | `evidence_increased` | 1429 | 1635 | +206 |
-| AS209378 | INIOS-AS - Inios Oy, FI | FI | `risk_level_changed` | 206 | 5 | -201 |
-| AS218721 | HSTX - HOSTOX GROUP S.R.L., RO | AE | `evidence_increased` | 163 | 352 | +189 |
-| AS17497 | LGHL-AS-AP - Liasail Global Hongkong Limited, HK | SC | `evidence_decreased` | 8236 | 8086 | -150 |
-| AS984 | OWS-NETWORK - OCTOPUS WEB SOLUTION INC, US | US | `evidence_increased` | 3100 | 3225 | +125 |
-| AS131275 | LBPL-AS-AP - Logon Broadband Pvt. Limited, PK | PK | `evidence_increased` | 160 | 280 | +120 |
-| AS401696 | COGNETCLOUD - cognetcloud INC, US | HK | `evidence_decreased` | 1308 | 1197 | -111 |
-| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_increased` | 1018 | 1129 | +111 |
-| AS147281 | LUCKYNET-AS-IN - Luckynet9 Private Limited, IN | AE | `evidence_decreased` | 386 | 298 | -88 |
-| AS137410 | MDMSL-AS-AP - MiM Digital Marketing Solution Ltd., BD | ES | `evidence_decreased` | 281 | 209 | -72 |
-| AS45758 | TTBP-AS-AP - Triple T Broadband Public Company Limited, TH | TH | `evidence_decreased` | 826 | 755 | -71 |
-| AS138524 | TTBP-AS-AP - Triple T Broadband Public Company Limited, TH | TH | `evidence_increased` | 869 | 940 | +71 |
-| AS21769 | AS-COLOAM - Colocation America Corporation, US | US | `evidence_increased` | 3265 | 3323 | +58 |
-| AS51852 | PLI-AS - Private Layer INC, PA | PA | `evidence_decreased` | 1218 | 1160 | -58 |
-| AS148978 | AAYAT-AS-AP - Aayat Host, BD | BD | `new_asn` | 0 | 43 | +43 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 120814 | 119057 | -1757 |
+| AS47193 | LAN-Optic - LAN-Optic, Ltd, RU | RU | `evidence_decreased` | 1079 | 129 | -950 |
+| AS52195 | AP-MEDIA-AS - AP-MEDIA Spolka z ograniczona odpowiedzalnoscia, PL | PL | `risk_level_changed` | 783 | 4 | -779 |
+| AS208843 | ALPHASTRIKE-RESEARCH - Alpha Strike Labs GmbH, DE | DE | `evidence_decreased` | 1275 | 738 | -537 |
+| AS206092 | SECFIREWALLAS - F.N.S. HOLDINGS LIMITED, CY | NL | `evidence_decreased` | 7809 | 7388 | -421 |
+| AS16276 | OVH - OVH SAS, FR | FR | `evidence_decreased` | 42853 | 42457 | -396 |
+| AS43395 | Ertebatat-Doorbord-Fars - Pooya Parto Qeshm Cooperative Company, IR | IR | `evidence_decreased` | 560 | 174 | -386 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_decreased` | 18861 | 18480 | -381 |
+| AS6849 | UKRTELNET - JSC _Ukrtelecom_, UA | UA | `evidence_decreased` | 9797 | 9416 | -381 |
+| AS203273 | NetCraftersOU - NetCrafters OU, EE | CY | `evidence_decreased` | 2031 | 1653 | -378 |
+| AS49325 | STAVSET-AS - OOO SET, RU | RU | `evidence_decreased` | 586 | 219 | -367 |
+| AS6789 | CRELCOM-NET - CRELCOM LLC, RU | RU | `evidence_increased` | 4318 | 4684 | +366 |
+| AS216071 | VDSINA - SERVERS TECH FZCO, AE | AE | `evidence_decreased` | 11999 | 11648 | -351 |
+| AS25229 | VOLIA-AS - PRIVATE JOINT STOCK COMPANY _DATAGROUP_, UA | UA | `evidence_decreased` | 450 | 102 | -348 |
+| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_decreased` | 14383 | 14043 | -340 |
+| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 17119 | 17431 | +312 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 28351 | 28074 | -277 |
+| AS35048 | BITERIKA-AS - Biterika Group LLC, RU | CZ | `evidence_decreased` | 5024 | 4753 | -271 |
+| AS47562 | FastLink - Fast Link Ltd, RU | RU | `evidence_decreased` | 951 | 680 | -271 |
+| AS51167 | CONTABO - Contabo GmbH, DE | DE | `evidence_decreased` | 17575 | 17318 | -257 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 168989 | 168735 | -254 |
+| AS270207 | AS270207 - MULTICARRIER JE S. DE R.L. DE C.V., MX | US | `evidence_increased` | 392 | 645 | +253 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_decreased` | 20832 | 20581 | -251 |
+| AS199741 | TRANSITX-BYOIP-Customers - TransitX Ltd, GB | NL | `evidence_decreased` | 710 | 460 | -250 |
+| AS394474 | WHITELABELCOLO393 - WhiteLabelColo, US | HN | `evidence_decreased` | 2047 | 1803 | -244 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
