@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-18T10:49:13Z`_
+_Last dataset build: `2026-12-19T10:20:17Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-18T10:49:13Z`_
+_Last updated: `2026-12-19T10:20:17Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_decreased` | 120814 | 119057 | -1757 |
-| AS47193 | LAN-Optic - LAN-Optic, Ltd, RU | RU | `evidence_decreased` | 1079 | 129 | -950 |
-| AS52195 | AP-MEDIA-AS - AP-MEDIA Spolka z ograniczona odpowiedzalnoscia, PL | PL | `risk_level_changed` | 783 | 4 | -779 |
-| AS208843 | ALPHASTRIKE-RESEARCH - Alpha Strike Labs GmbH, DE | DE | `evidence_decreased` | 1275 | 738 | -537 |
-| AS206092 | SECFIREWALLAS - F.N.S. HOLDINGS LIMITED, CY | NL | `evidence_decreased` | 7809 | 7388 | -421 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_decreased` | 42853 | 42457 | -396 |
-| AS43395 | Ertebatat-Doorbord-Fars - Pooya Parto Qeshm Cooperative Company, IR | IR | `evidence_decreased` | 560 | 174 | -386 |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_decreased` | 18861 | 18480 | -381 |
-| AS6849 | UKRTELNET - JSC _Ukrtelecom_, UA | UA | `evidence_decreased` | 9797 | 9416 | -381 |
-| AS203273 | NetCraftersOU - NetCrafters OU, EE | CY | `evidence_decreased` | 2031 | 1653 | -378 |
-| AS49325 | STAVSET-AS - OOO SET, RU | RU | `evidence_decreased` | 586 | 219 | -367 |
-| AS6789 | CRELCOM-NET - CRELCOM LLC, RU | RU | `evidence_increased` | 4318 | 4684 | +366 |
-| AS216071 | VDSINA - SERVERS TECH FZCO, AE | AE | `evidence_decreased` | 11999 | 11648 | -351 |
-| AS25229 | VOLIA-AS - PRIVATE JOINT STOCK COMPANY _DATAGROUP_, UA | UA | `evidence_decreased` | 450 | 102 | -348 |
-| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_decreased` | 14383 | 14043 | -340 |
-| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 17119 | 17431 | +312 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 28351 | 28074 | -277 |
-| AS35048 | BITERIKA-AS - Biterika Group LLC, RU | CZ | `evidence_decreased` | 5024 | 4753 | -271 |
-| AS47562 | FastLink - Fast Link Ltd, RU | RU | `evidence_decreased` | 951 | 680 | -271 |
-| AS51167 | CONTABO - Contabo GmbH, DE | DE | `evidence_decreased` | 17575 | 17318 | -257 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 168989 | 168735 | -254 |
-| AS270207 | AS270207 - MULTICARRIER JE S. DE R.L. DE C.V., MX | US | `evidence_increased` | 392 | 645 | +253 |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_decreased` | 20832 | 20581 | -251 |
-| AS199741 | TRANSITX-BYOIP-Customers - TransitX Ltd, GB | NL | `evidence_decreased` | 710 | 460 | -250 |
-| AS394474 | WHITELABELCOLO393 - WhiteLabelColo, US | HN | `evidence_decreased` | 2047 | 1803 | -244 |
+| AS6079 | RCN-AS - RCN, US | US | `evidence_decreased` | 25130 | 21976 | -3154 |
+| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_decreased` | 14043 | 11850 | -2193 |
+| AS36898 | Black Currant Consultant cc - Black Currant Consultant cc, ZA | SC | `evidence_increased` | 1043 | 3079 | +2036 |
+| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 119057 | 120814 | +1757 |
+| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_decreased` | 9230 | 8110 | -1120 |
+| AS11427 | TWC-11427-TEXAS - Charter Communications LLC, US | US | `evidence_increased` | 4681 | 5801 | +1120 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18480 | 19514 | +1034 |
+| AS47193 | LAN-Optic - LAN-Optic, Ltd, RU | RU | `evidence_increased` | 129 | 1079 | +950 |
+| AS52195 | AP-MEDIA-AS - AP-MEDIA Spolka z ograniczona odpowiedzalnoscia, PL | PL | `risk_level_changed` | 4 | 783 | +779 |
+| AS208843 | ALPHASTRIKE-RESEARCH - Alpha Strike Labs GmbH, DE | DE | `evidence_increased` | 738 | 1275 | +537 |
+| AS206092 | SECFIREWALLAS - F.N.S. HOLDINGS LIMITED, CY | NL | `evidence_increased` | 7388 | 7809 | +421 |
+| AS43395 | Ertebatat-Doorbord-Fars - Pooya Parto Qeshm Cooperative Company, IR | IR | `evidence_increased` | 174 | 560 | +386 |
+| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 42457 | 42842 | +385 |
+| AS6849 | UKRTELNET - JSC _Ukrtelecom_, UA | UA | `evidence_increased` | 9416 | 9797 | +381 |
+| AS203273 | NetCraftersOU - NetCrafters OU, EE | CY | `evidence_increased` | 1653 | 2031 | +378 |
+| AS49325 | STAVSET-AS - OOO SET, RU | RU | `evidence_increased` | 219 | 586 | +367 |
+| AS6789 | CRELCOM-NET - CRELCOM LLC, RU | RU | `evidence_decreased` | 4684 | 4318 | -366 |
+| AS216071 | VDSINA - SERVERS TECH FZCO, AE | AE | `evidence_increased` | 11648 | 11999 | +351 |
+| AS25229 | VOLIA-AS - PRIVATE JOINT STOCK COMPANY _DATAGROUP_, UA | UA | `evidence_increased` | 102 | 450 | +348 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_increased` | 28074 | 28351 | +277 |
+| AS35048 | BITERIKA-AS - Biterika Group LLC, RU | CZ | `evidence_increased` | 4753 | 5024 | +271 |
+| AS47562 | FastLink - Fast Link Ltd, RU | RU | `evidence_increased` | 680 | 951 | +271 |
+| AS25198 | ZetServers - INTERKVM HOST SRL, RO | RO | `evidence_increased` | 1205 | 1462 | +257 |
+| AS51167 | CONTABO - Contabo GmbH, DE | DE | `evidence_increased` | 17318 | 17575 | +257 |
+| AS34984 | TELLCOM-AS - Superonline Iletisim Hizmetleri A.S., TR | TR | `evidence_decreased` | 2351 | 2095 | -256 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
