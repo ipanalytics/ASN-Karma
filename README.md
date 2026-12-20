@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-19T10:20:17Z`_
+_Last dataset build: `2026-12-20T10:26:00Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-19T10:20:17Z`_
+_Last updated: `2026-12-20T10:26:00Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS6079 | RCN-AS - RCN, US | US | `evidence_decreased` | 25130 | 21976 | -3154 |
-| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_decreased` | 14043 | 11850 | -2193 |
-| AS36898 | Black Currant Consultant cc - Black Currant Consultant cc, ZA | SC | `evidence_increased` | 1043 | 3079 | +2036 |
-| AS14061 | DIGITALOCEAN-ASN - DigitalOcean, LLC, US | US | `evidence_increased` | 119057 | 120814 | +1757 |
-| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_decreased` | 9230 | 8110 | -1120 |
-| AS11427 | TWC-11427-TEXAS - Charter Communications LLC, US | US | `evidence_increased` | 4681 | 5801 | +1120 |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18480 | 19514 | +1034 |
-| AS47193 | LAN-Optic - LAN-Optic, Ltd, RU | RU | `evidence_increased` | 129 | 1079 | +950 |
-| AS52195 | AP-MEDIA-AS - AP-MEDIA Spolka z ograniczona odpowiedzalnoscia, PL | PL | `risk_level_changed` | 4 | 783 | +779 |
-| AS208843 | ALPHASTRIKE-RESEARCH - Alpha Strike Labs GmbH, DE | DE | `evidence_increased` | 738 | 1275 | +537 |
-| AS206092 | SECFIREWALLAS - F.N.S. HOLDINGS LIMITED, CY | NL | `evidence_increased` | 7388 | 7809 | +421 |
-| AS43395 | Ertebatat-Doorbord-Fars - Pooya Parto Qeshm Cooperative Company, IR | IR | `evidence_increased` | 174 | 560 | +386 |
-| AS16276 | OVH - OVH SAS, FR | FR | `evidence_increased` | 42457 | 42842 | +385 |
-| AS6849 | UKRTELNET - JSC _Ukrtelecom_, UA | UA | `evidence_increased` | 9416 | 9797 | +381 |
-| AS203273 | NetCraftersOU - NetCrafters OU, EE | CY | `evidence_increased` | 1653 | 2031 | +378 |
-| AS49325 | STAVSET-AS - OOO SET, RU | RU | `evidence_increased` | 219 | 586 | +367 |
-| AS6789 | CRELCOM-NET - CRELCOM LLC, RU | RU | `evidence_decreased` | 4684 | 4318 | -366 |
-| AS216071 | VDSINA - SERVERS TECH FZCO, AE | AE | `evidence_increased` | 11648 | 11999 | +351 |
-| AS25229 | VOLIA-AS - PRIVATE JOINT STOCK COMPANY _DATAGROUP_, UA | UA | `evidence_increased` | 102 | 450 | +348 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_increased` | 28074 | 28351 | +277 |
-| AS35048 | BITERIKA-AS - Biterika Group LLC, RU | CZ | `evidence_increased` | 4753 | 5024 | +271 |
-| AS47562 | FastLink - Fast Link Ltd, RU | RU | `evidence_increased` | 680 | 951 | +271 |
-| AS25198 | ZetServers - INTERKVM HOST SRL, RO | RO | `evidence_increased` | 1205 | 1462 | +257 |
-| AS51167 | CONTABO - Contabo GmbH, DE | DE | `evidence_increased` | 17318 | 17575 | +257 |
-| AS34984 | TELLCOM-AS - Superonline Iletisim Hizmetleri A.S., TR | TR | `evidence_decreased` | 2351 | 2095 | -256 |
+| AS6079 | RCN-AS - RCN, US | US | `evidence_increased` | 21976 | 25130 | +3154 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_decreased` | 19514 | 18517 | -997 |
+| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_increased` | 11850 | 12230 | +380 |
+| AS6789 | CRELCOM-NET - CRELCOM LLC, RU | RU | `evidence_increased` | 4318 | 4676 | +358 |
+| AS138190 | GHC-AS-AP - GLOBAL-ICT HONGKONG CO.LIMITED, HK | GB | `risk_level_changed` | 1 | 352 | +351 |
+| AS35916 | MULTA-ASN1 - MULTACOM CORPORATION, US | SC | `evidence_decreased` | 3002 | 2810 | -192 |
+| AS273034 | AS273034 - COMPANIA DE TELECOMUNICACIONES LEON & RODAS LR-COMPTEL S.A., EC | SC | `risk_level_changed` | 158 | 4 | -154 |
+| AS51852 | PLI-AS - Private Layer INC, PA | PA | `evidence_increased` | 1026 | 1160 | +134 |
+| AS214238 | iwihost - HOST TELECOM LTD, GB | SC | `evidence_increased` | 706 | 826 | +120 |
+| AS207462 | LuxeNetwork - Al-Jeel Al-Sabei Internet Services Co., Ltd, IQ | IQ | `evidence_decreased` | 109 | 21 | -88 |
+| AS8048 | AS8048 - CANTV Servicios, Venezuela, VE | VE | `evidence_decreased` | 1365 | 1286 | -79 |
+| AS211422 | OnlineInternet - Emre Aydogan, TR | TR | `risk_level_changed` | 84 | 5 | -79 |
+| AS210387 | GUARDY - Guardy Limited, GB | DE | `evidence_increased` | 84 | 159 | +75 |
+| AS266327 | AS266327 - NCS-Fibra ( New Central Solutions ), BR | BR | `evidence_decreased` | 129 | 63 | -66 |
+| AS136809 | FASTZONEIT-AS-AP - FAST ZONE IT, BD | AE | `evidence_increased` | 586 | 651 | +65 |
+| AS1054 | ZONT-LLC - Zont LLC, US | US | `evidence_decreased` | 639 | 580 | -59 |
+| AS45691 | DODO-CORE - DODO K.K., JP | JP | `evidence_decreased` | 67 | 8 | -59 |
+| AS52468 | AS52468 - UFINET PANAMA S.A., PA | AR | `evidence_increased` | 5660 | 5705 | +45 |
+| AS264668 | AS264668 - NEGOCIOS Y TELEFONIA NEDETEL S.A., EC | AR | `evidence_decreased` | 275 | 230 | -45 |
+| AS267952 | AS267952 - HILINK TECNOLOGIA E COMUNICACAO LTDA, BR | BR | `evidence_decreased` | 142 | 100 | -42 |
+| AS153531 | DCITPL-AS-AP - DATAGEEKS CLOUD IP TECHNOLOGY PRIVATE LIMITED, IN | IN | `risk_level_changed` | 1 | 42 | +41 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168780 | 168820 | +40 |
+| AS43201 | TELEMATIKA-AS - Telematika LLC, RU | RU | `evidence_increased` | 130 | 164 | +34 |
+| AS14315 | 1GSERVERS - 1GSERVERS, LLC, US | US | `evidence_decreased` | 360 | 333 | -27 |
+| AS203446 | AS203446 - SMARTNET Germany GmbH, DE | DE | `evidence_decreased` | 207 | 183 | -24 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
