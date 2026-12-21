@@ -410,7 +410,8 @@ command:
 
 ## License
 
-MIT license.
+MITNC-1.0 (MIT + No Claude) — see [`LICENSE`](./LICENSE) for the full text. Third-party data and upstream sources keep their own terms.
+
 
 ## Disclaimer
 
