@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-20T10:26:00Z`_
+_Last dataset build: `2026-12-21T12:22:32Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-20T10:26:00Z`_
+_Last updated: `2026-12-21T12:22:32Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS6079 | RCN-AS - RCN, US | US | `evidence_increased` | 21976 | 25130 | +3154 |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_decreased` | 19514 | 18517 | -997 |
-| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_increased` | 11850 | 12230 | +380 |
-| AS6789 | CRELCOM-NET - CRELCOM LLC, RU | RU | `evidence_increased` | 4318 | 4676 | +358 |
-| AS138190 | GHC-AS-AP - GLOBAL-ICT HONGKONG CO.LIMITED, HK | GB | `risk_level_changed` | 1 | 352 | +351 |
-| AS35916 | MULTA-ASN1 - MULTACOM CORPORATION, US | SC | `evidence_decreased` | 3002 | 2810 | -192 |
-| AS273034 | AS273034 - COMPANIA DE TELECOMUNICACIONES LEON & RODAS LR-COMPTEL S.A., EC | SC | `risk_level_changed` | 158 | 4 | -154 |
-| AS51852 | PLI-AS - Private Layer INC, PA | PA | `evidence_increased` | 1026 | 1160 | +134 |
-| AS214238 | iwihost - HOST TELECOM LTD, GB | SC | `evidence_increased` | 706 | 826 | +120 |
-| AS207462 | LuxeNetwork - Al-Jeel Al-Sabei Internet Services Co., Ltd, IQ | IQ | `evidence_decreased` | 109 | 21 | -88 |
-| AS8048 | AS8048 - CANTV Servicios, Venezuela, VE | VE | `evidence_decreased` | 1365 | 1286 | -79 |
-| AS211422 | OnlineInternet - Emre Aydogan, TR | TR | `risk_level_changed` | 84 | 5 | -79 |
-| AS210387 | GUARDY - Guardy Limited, GB | DE | `evidence_increased` | 84 | 159 | +75 |
-| AS266327 | AS266327 - NCS-Fibra ( New Central Solutions ), BR | BR | `evidence_decreased` | 129 | 63 | -66 |
-| AS136809 | FASTZONEIT-AS-AP - FAST ZONE IT, BD | AE | `evidence_increased` | 586 | 651 | +65 |
-| AS1054 | ZONT-LLC - Zont LLC, US | US | `evidence_decreased` | 639 | 580 | -59 |
-| AS45691 | DODO-CORE - DODO K.K., JP | JP | `evidence_decreased` | 67 | 8 | -59 |
-| AS52468 | AS52468 - UFINET PANAMA S.A., PA | AR | `evidence_increased` | 5660 | 5705 | +45 |
-| AS264668 | AS264668 - NEGOCIOS Y TELEFONIA NEDETEL S.A., EC | AR | `evidence_decreased` | 275 | 230 | -45 |
-| AS267952 | AS267952 - HILINK TECNOLOGIA E COMUNICACAO LTDA, BR | BR | `evidence_decreased` | 142 | 100 | -42 |
-| AS153531 | DCITPL-AS-AP - DATAGEEKS CLOUD IP TECHNOLOGY PRIVATE LIMITED, IN | IN | `risk_level_changed` | 1 | 42 | +41 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168780 | 168820 | +40 |
-| AS43201 | TELEMATIKA-AS - Telematika LLC, RU | RU | `evidence_increased` | 130 | 164 | +34 |
-| AS14315 | 1GSERVERS - 1GSERVERS, LLC, US | US | `evidence_decreased` | 360 | 333 | -27 |
-| AS203446 | AS203446 - SMARTNET Germany GmbH, DE | DE | `evidence_decreased` | 207 | 183 | -24 |
+| AS8075 | MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US | US | `evidence_decreased` | 52138 | 47978 | -4160 |
+| AS36352 | AS-COLOCROSSING - HostPapa, US | US | `evidence_decreased` | 31170 | 29260 | -1910 |
+| AS21928 | T-MOBILE-AS21928 - T-Mobile USA, Inc., US | US | `evidence_decreased` | 1527 | 58 | -1469 |
+| AS63949 | AKAMAI-LINODE-AP - Akamai Connected Cloud, SG | US | `evidence_decreased` | 14773 | 13305 | -1468 |
+| AS22552 | ESITED - eSited Solutions, US | US | `evidence_decreased` | 8811 | 7429 | -1382 |
+| AS9009 | M247 - M247 Europe SRL, RO | RO | `evidence_decreased` | 14829 | 13635 | -1194 |
+| AS14956 | ROUTERHOSTING - RouterHosting LLC, US | US | `evidence_decreased` | 3577 | 2554 | -1023 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_decreased` | 18517 | 17600 | -917 |
+| AS13335 | CLOUDFLARENET - Cloudflare, Inc., US | US | `evidence_decreased` | 4504 | 3710 | -794 |
+| AS21769 | AS-COLOAM - Colocation America Corporation, US | US | `evidence_decreased` | 3323 | 2805 | -518 |
+| AS18779 | EGIHOSTING - EGIHosting, US | US | `evidence_decreased` | 6368 | 5888 | -480 |
+| AS40065 | CNSERVERS - CNSERVERS LLC, US | US | `evidence_decreased` | 2908 | 2445 | -463 |
+| AS44559 | ITHOSTLINE - IT HOSTLINE LTD, CY | SC | `evidence_decreased` | 3750 | 3307 | -443 |
+| AS213954 | GTS-AS - Global Transit Systems LLC, US | SC | `evidence_decreased` | 5380 | 4945 | -435 |
+| AS6789 | CRELCOM-NET - CRELCOM LLC, RU | RU | `evidence_decreased` | 4676 | 4318 | -358 |
+| AS15169 | GOOGLE - Google LLC, US | US | `evidence_decreased` | 3051 | 2737 | -314 |
+| AS51167 | CONTABO - Contabo GmbH, DE | DE | `evidence_decreased` | 17575 | 17276 | -299 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 28351 | 28079 | -272 |
+| AS7203 | LEASEWEB-USA-SFO - Leaseweb USA, Inc., US | US | `evidence_decreased` | 1036 | 784 | -252 |
+| AS396356 | LATITUDE-SH - Latitude.sh, US | US | `evidence_decreased` | 5795 | 5543 | -252 |
+| AS152606 | LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION, BD | AE | `evidence_decreased` | 547 | 312 | -235 |
+| AS394380 | LEASEWEB-USA-DAL - Leaseweb USA, Inc., US | US | `evidence_decreased` | 1246 | 1018 | -228 |
+| AS26658 | HENGTONG-IDC-LLC - HT, US | HK | `evidence_decreased` | 4203 | 3989 | -214 |
+| AS396362 | LEASEWEB-USA-NYC - Leaseweb USA, Inc., US | US | `evidence_decreased` | 864 | 651 | -213 |
+| AS47007 | AS4-COLOAM - Colocation America Corporation, US | US | `evidence_decreased` | 1972 | 1766 | -206 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
