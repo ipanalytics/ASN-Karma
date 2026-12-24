@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-23T11:51:42Z`_
+_Last dataset build: `2026-12-24T11:57:55Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-23T11:51:42Z`_
+_Last updated: `2026-12-24T11:57:55Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18124 | 18800 | +676 |
-| AS20001 | TWC-20001-PACWEST - Charter Communications LLC, US | US | `evidence_decreased` | 4820 | 4268 | -552 |
-| AS131471 | LOGINMEPVTLTD-AS-AP - Login.Me (Pvt) Ltd, PK | PK | `evidence_decreased` | 1196 | 890 | -306 |
-| AS328608 | Africa on Cloud - Africa on Cloud, ZA | SC | `evidence_increased` | 988 | 1249 | +261 |
-| AS138590 | PRIMENETWORKS-AS-AP - Prime Networks, PK | PK | `evidence_decreased` | 445 | 215 | -230 |
-| AS6461 | ZAYO-6461 - Zayo Bandwidth, US | GB | `evidence_decreased` | 2893 | 2722 | -171 |
-| AS27827 | AS27827 - LARRAURI GUALBERTO JOSE, AR | AR | `risk_level_changed` | 2 | 159 | +157 |
-| AS137410 | MDMSL-AS-AP - MiM Digital Marketing Solution Ltd., BD | US | `evidence_decreased` | 146 | 20 | -126 |
-| AS214238 | iwihost - HOST TELECOM LTD, GB | SC | `evidence_decreased` | 987 | 867 | -120 |
-| AS136809 | FASTZONEIT-AS-AP - FAST ZONE IT, BD | AE | `evidence_increased` | 274 | 351 | +77 |
-| AS152606 | LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION, BD | UA | `evidence_decreased` | 227 | 151 | -76 |
-| AS45194 | SIPL-AS - Syscon Infoway Pvt. Ltd., IN | IN | `risk_level_changed` | 76 | 2 | -74 |
-| AS26479 | SDC-AS - Point Broadband Fiber Holding, LLC, US | US | `risk_level_changed` | 82 | 15 | -67 |
-| AS6282 | FONL-6282 - Fiber Optical Network LLC, US | US | `risk_level_changed` | 273 | 310 | +37 |
-| AS52276 | AS52276 - UFINET Guatemala S. A., GT | AR | `new_asn` | 0 | 34 | +34 |
-| AS52468 | AS52468 - UFINET PANAMA S.A., PA | AR | `evidence_decreased` | 5705 | 5671 | -34 |
-| AS270158 | AS270158 - Wantelco SAS de CV, MX | US | `evidence_decreased` | 197 | 168 | -29 |
-| AS272358 | AS272358 - FIBRA SLP S.A. DE C.V, MX | GB | `risk_level_changed` | 3 | 32 | +29 |
-| AS265816 | AS265816 - DELCO IMAGEN S.A., AR | AR | `evidence_increased` | 15 | 40 | +25 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_increased` | 28351 | 28374 | +23 |
-| AS812 | ROGERS-COMMUNICATIONS - Rogers Communications Canada Inc., CA | CA | `evidence_increased` | 1364 | 1385 | +21 |
-| AS13649 | ASN-FLEXENTIAL - Flexential Colorado Corp., US | US | `evidence_increased` | 76 | 94 | +18 |
-| AS58212 | DATAFOREST - dataforest GmbH, DE | DE | `evidence_decreased` | 1237 | 1224 | -13 |
-| AS203948 | MARF-LLCFlex-AS - LLC Flex, RU | RU | `risk_level_changed` | 4 | 17 | +13 |
-| AS979 | NETLAB-SDN - NetLab Global, US | US | `evidence_decreased` | 3497 | 3485 | -12 |
+| AS34984 | TELLCOM-AS - Superonline Iletisim Hizmetleri A.S., TR | TR | `evidence_decreased` | 2095 | 1842 | -253 |
+| AS217782 | CLOUDBT - CloudBT Telekomunikasyon Anonim Sirketi, TR | TR | `risk_level_changed` | 1 | 254 | +253 |
+| AS131471 | LOGINMEPVTLTD-AS-AP - Login.Me (Pvt) Ltd, PK | PK | `evidence_increased` | 890 | 1129 | +239 |
+| AS138590 | PRIMENETWORKS-AS-AP - Prime Networks, PK | SC | `evidence_increased` | 215 | 445 | +230 |
+| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 28374 | 28248 | -126 |
+| AS138915 | KAOPU-HK - Kaopu Cloud HK Limited, HK | US | `evidence_decreased` | 571 | 469 | -102 |
+| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED, HK | US | `evidence_increased` | 3895 | 3997 | +102 |
+| AS40676 | AS40676 - Psychz Networks, US | US | `evidence_increased` | 2501 | 2601 | +100 |
+| AS45194 | SIPL-AS - Syscon Infoway Pvt. Ltd., IN | IN | `risk_level_changed` | 2 | 76 | +74 |
+| AS207043 | DEDIK-IO - DEDIK SERVICES LIMITED, GB | BG | `evidence_decreased` | 873 | 814 | -59 |
+| AS28271 | AS28271 - DataCorpore Servicos e Representacoes, BR | BR | `evidence_decreased` | 121 | 74 | -47 |
+| AS219010 | Prosto-AS - Prosto Solution LLC, GE | US | `evidence_decreased` | 252 | 207 | -45 |
+| AS400909 | TRAVCHIS - TRAVCHIS, LLC, US | FR | `evidence_increased` | 24 | 69 | +45 |
+| AS7459 | GRANDECOM-AS1 - Grande Communications Networks, LLC, US | US | `evidence_increased` | 1354 | 1398 | +44 |
+| AS39572 | ADVANCEDHOSTERS-AS - DataWeb Global Group B.V., NL | NL | `evidence_increased` | 124 | 166 | +42 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168876 | 168916 | +40 |
+| AS55933 | CLOUDIE-AS-AP - Cloudie Limited, HK | HK | `evidence_decreased` | 124 | 90 | -34 |
+| AS133731 | CLOUDIE-AS-AP - Cloudie Limited, HK | HK | `evidence_increased` | 337 | 371 | +34 |
+| AS401152 | ACEDATACENTERS-DCH - Ace Data Centers II, L.L.C., US | US | `evidence_increased` | 253 | 287 | +34 |
+| AS52468 | AS52468 - UFINET PANAMA S.A., PA | AR | `evidence_decreased` | 5671 | 5642 | -29 |
+| AS51722 | AS-PIXOOF - PIXOOF TEKNOLOJI ANONIM SIRKETI, TR | TR | `evidence_decreased` | 65 | 37 | -28 |
+| AS198130 | IPSAL - Salimov Rustam Khayriddinovich, RU | TR | `evidence_decreased` | 33 | 6 | -27 |
+| AS215929 | datacampus - Data Campus Limited, HK | DE | `evidence_decreased` | 80 | 53 | -27 |
+| AS61112 | AkileCloud - AKILE LTD, GB | SC | `evidence_decreased` | 1108 | 1082 | -26 |
+| AS25198 | ZetServers - INTERKVM HOST SRL, RO | RO | `evidence_increased` | 1462 | 1487 | +25 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
