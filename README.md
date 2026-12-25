@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-24T11:57:55Z`_
+_Last dataset build: `2026-12-25T11:49:23Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-24T11:57:55Z`_
+_Last updated: `2026-12-25T11:49:23Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS34984 | TELLCOM-AS - Superonline Iletisim Hizmetleri A.S., TR | TR | `evidence_decreased` | 2095 | 1842 | -253 |
-| AS217782 | CLOUDBT - CloudBT Telekomunikasyon Anonim Sirketi, TR | TR | `risk_level_changed` | 1 | 254 | +253 |
-| AS131471 | LOGINMEPVTLTD-AS-AP - Login.Me (Pvt) Ltd, PK | PK | `evidence_increased` | 890 | 1129 | +239 |
-| AS138590 | PRIMENETWORKS-AS-AP - Prime Networks, PK | SC | `evidence_increased` | 215 | 445 | +230 |
-| AS212238 | CDNEXT - Datacamp Limited, GB | US | `evidence_decreased` | 28374 | 28248 | -126 |
-| AS138915 | KAOPU-HK - Kaopu Cloud HK Limited, HK | US | `evidence_decreased` | 571 | 469 | -102 |
-| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED, HK | US | `evidence_increased` | 3895 | 3997 | +102 |
-| AS40676 | AS40676 - Psychz Networks, US | US | `evidence_increased` | 2501 | 2601 | +100 |
-| AS45194 | SIPL-AS - Syscon Infoway Pvt. Ltd., IN | IN | `risk_level_changed` | 2 | 76 | +74 |
-| AS207043 | DEDIK-IO - DEDIK SERVICES LIMITED, GB | BG | `evidence_decreased` | 873 | 814 | -59 |
-| AS28271 | AS28271 - DataCorpore Servicos e Representacoes, BR | BR | `evidence_decreased` | 121 | 74 | -47 |
-| AS219010 | Prosto-AS - Prosto Solution LLC, GE | US | `evidence_decreased` | 252 | 207 | -45 |
-| AS400909 | TRAVCHIS - TRAVCHIS, LLC, US | FR | `evidence_increased` | 24 | 69 | +45 |
-| AS7459 | GRANDECOM-AS1 - Grande Communications Networks, LLC, US | US | `evidence_increased` | 1354 | 1398 | +44 |
-| AS39572 | ADVANCEDHOSTERS-AS - DataWeb Global Group B.V., NL | NL | `evidence_increased` | 124 | 166 | +42 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168876 | 168916 | +40 |
-| AS55933 | CLOUDIE-AS-AP - Cloudie Limited, HK | HK | `evidence_decreased` | 124 | 90 | -34 |
-| AS133731 | CLOUDIE-AS-AP - Cloudie Limited, HK | HK | `evidence_increased` | 337 | 371 | +34 |
-| AS401152 | ACEDATACENTERS-DCH - Ace Data Centers II, L.L.C., US | US | `evidence_increased` | 253 | 287 | +34 |
-| AS52468 | AS52468 - UFINET PANAMA S.A., PA | AR | `evidence_decreased` | 5671 | 5642 | -29 |
-| AS51722 | AS-PIXOOF - PIXOOF TEKNOLOJI ANONIM SIRKETI, TR | TR | `evidence_decreased` | 65 | 37 | -28 |
-| AS198130 | IPSAL - Salimov Rustam Khayriddinovich, RU | TR | `evidence_decreased` | 33 | 6 | -27 |
-| AS215929 | datacampus - Data Campus Limited, HK | DE | `evidence_decreased` | 80 | 53 | -27 |
-| AS61112 | AkileCloud - AKILE LTD, GB | SC | `evidence_decreased` | 1108 | 1082 | -26 |
-| AS25198 | ZetServers - INTERKVM HOST SRL, RO | RO | `evidence_increased` | 1462 | 1487 | +25 |
+| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_decreased` | 21272 | 20053 | -1219 |
+| AS134292 | LIMRA-AS-IN - Limrafiber Mvc Info Pvt Ltd, IN | UA | `risk_level_changed` | 3 | 82 | +79 |
+| AS4637 | ASN-TELSTRA-GLOBAL - Telstra Global, HK | US | `evidence_increased` | 2358 | 2427 | +69 |
+| AS202736 | WISDOM - WISDOM CLOUD INTERNET TECHNOLOGY PTE. LTD., SG | ZA | `evidence_decreased` | 143 | 74 | -69 |
+| AS50867 | ORG-LVA15-AS - HOSTKEY B.V., NL | RU | `evidence_increased` | 922 | 989 | +67 |
+| AS402498 | AS-CN-BYOIP - Compatible Network, US | AE | `new_asn` | 0 | 57 | +57 |
+| AS215224 | NOVOSERVE-CUSTOMERS-AS - NovoServe B.V., NL | US | `evidence_decreased` | 190 | 139 | -51 |
+| AS138590 | PRIMENETWORKS-AS-AP - Prime Networks, PK | SC | `evidence_decreased` | 445 | 406 | -39 |
+| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `evidence_increased` | 212 | 242 | +30 |
+| AS57675 | SEANET - Seabak LLC, AZ | AZ | `evidence_decreased` | 33 | 8 | -25 |
+| AS206787 | OSV - IP Odintsov Stepan Vladimirovich, RU | RU | `evidence_decreased` | 77 | 55 | -22 |
+| AS49981 | WorldStream - WorldStream B.V., NL | NL | `evidence_decreased` | 2835 | 2814 | -21 |
+| AS218721 | HSTX - HOSTOX GROUP S.R.L., RO | AE | `evidence_increased` | 364 | 385 | +21 |
+| AS40676 | AS40676 - Psychz Networks, US | US | `evidence_decreased` | 2601 | 2581 | -20 |
+| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_increased` | 5540 | 5559 | +19 |
+| AS56040 | CMNET-GuangDong-AP - China Mobile communications corporation, CN | CN | `evidence_decreased` | 165 | 146 | -19 |
+| AS27712 | AS27712 - Paulo Dias de Araujo Filho, BR | BR | `evidence_increased` | 534 | 552 | +18 |
+| AS8851 | EDGE - GCI Network Solutions Limited, GB | GB | `evidence_decreased` | 488 | 472 | -16 |
+| AS201097 | kvanta-llc - KVANTA LLC, RU | RU | `evidence_increased` | 94 | 106 | +12 |
+| AS51396 | PFCLOUD - Pfcloud UG (haftungsbeschrankt), DE | DE | `evidence_decreased` | 589 | 578 | -11 |
+| AS152565 | JOYSVC-AS-IN - JOY SERVICES, IN | IN | `evidence_increased` | 95 | 106 | +11 |
+| AS217959 | O7internet - zero sapte security srl, RO | RO | `evidence_increased` | 72 | 83 | +11 |
+| AS149513 | VCL-147-149513 - Vertex Connectivity LLC, US | AE | `evidence_increased` | 192 | 201 | +9 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18802 | 18809 | +7 |
+| AS48539 | bifrost-systems - Bifrost Systems OU, EE | UA | `evidence_increased` | 46 | 53 | +7 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
