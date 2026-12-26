@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-25T11:49:23Z`_
+_Last dataset build: `2026-12-26T11:17:34Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-25T11:49:23Z`_
+_Last updated: `2026-12-26T11:17:34Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS22773 | ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC, US | US | `evidence_decreased` | 21272 | 20053 | -1219 |
-| AS134292 | LIMRA-AS-IN - Limrafiber Mvc Info Pvt Ltd, IN | UA | `risk_level_changed` | 3 | 82 | +79 |
-| AS4637 | ASN-TELSTRA-GLOBAL - Telstra Global, HK | US | `evidence_increased` | 2358 | 2427 | +69 |
-| AS202736 | WISDOM - WISDOM CLOUD INTERNET TECHNOLOGY PTE. LTD., SG | ZA | `evidence_decreased` | 143 | 74 | -69 |
-| AS50867 | ORG-LVA15-AS - HOSTKEY B.V., NL | RU | `evidence_increased` | 922 | 989 | +67 |
-| AS402498 | AS-CN-BYOIP - Compatible Network, US | AE | `new_asn` | 0 | 57 | +57 |
-| AS215224 | NOVOSERVE-CUSTOMERS-AS - NovoServe B.V., NL | US | `evidence_decreased` | 190 | 139 | -51 |
-| AS138590 | PRIMENETWORKS-AS-AP - Prime Networks, PK | SC | `evidence_decreased` | 445 | 406 | -39 |
-| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `evidence_increased` | 212 | 242 | +30 |
-| AS57675 | SEANET - Seabak LLC, AZ | AZ | `evidence_decreased` | 33 | 8 | -25 |
-| AS206787 | OSV - IP Odintsov Stepan Vladimirovich, RU | RU | `evidence_decreased` | 77 | 55 | -22 |
-| AS49981 | WorldStream - WorldStream B.V., NL | NL | `evidence_decreased` | 2835 | 2814 | -21 |
-| AS218721 | HSTX - HOSTOX GROUP S.R.L., RO | AE | `evidence_increased` | 364 | 385 | +21 |
-| AS40676 | AS40676 - Psychz Networks, US | US | `evidence_decreased` | 2601 | 2581 | -20 |
-| AS9808 | CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd., CN | CN | `evidence_increased` | 5540 | 5559 | +19 |
-| AS56040 | CMNET-GuangDong-AP - China Mobile communications corporation, CN | CN | `evidence_decreased` | 165 | 146 | -19 |
-| AS27712 | AS27712 - Paulo Dias de Araujo Filho, BR | BR | `evidence_increased` | 534 | 552 | +18 |
-| AS8851 | EDGE - GCI Network Solutions Limited, GB | GB | `evidence_decreased` | 488 | 472 | -16 |
-| AS201097 | kvanta-llc - KVANTA LLC, RU | RU | `evidence_increased` | 94 | 106 | +12 |
-| AS51396 | PFCLOUD - Pfcloud UG (haftungsbeschrankt), DE | DE | `evidence_decreased` | 589 | 578 | -11 |
-| AS152565 | JOYSVC-AS-IN - JOY SERVICES, IN | IN | `evidence_increased` | 95 | 106 | +11 |
-| AS217959 | O7internet - zero sapte security srl, RO | RO | `evidence_increased` | 72 | 83 | +11 |
-| AS149513 | VCL-147-149513 - Vertex Connectivity LLC, US | AE | `evidence_increased` | 192 | 201 | +9 |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18802 | 18809 | +7 |
-| AS48539 | bifrost-systems - Bifrost Systems OU, EE | UA | `evidence_increased` | 46 | 53 | +7 |
+| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_decreased` | 12243 | 10524 | -1719 |
+| AS35916 | MULTA-ASN1 - MULTACOM CORPORATION, US | SC | `evidence_increased` | 2808 | 2954 | +146 |
+| AS835 | GOCODEIT-EDGE - GoCodeIT Inc, CA | CA | `evidence_increased` | 1043 | 1169 | +126 |
+| AS152179 | GCNL-AS-AP - GLOBAL COMMUNICATION NETWORK LIMITED, HK | US | `evidence_decreased` | 2027 | 1927 | -100 |
+| AS138590 | PRIMENETWORKS-AS-AP - Prime Networks, PK | SC | `evidence_increased` | 406 | 445 | +39 |
+| AS403092 | HOSTRAM - HOSTRAM LLC, US | GB | `evidence_increased` | 57 | 91 | +34 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168914 | 168942 | +28 |
+| AS140227 | HKCICL-AS-AP - Hong Kong Communications International Co., Limited, HK | HK | `evidence_decreased` | 343 | 324 | -19 |
+| AS133731 | CLOUDIE-AS-AP - Cloudie Limited, HK | HK | `evidence_decreased` | 371 | 353 | -18 |
+| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_increased` | 1135 | 1153 | +18 |
+| AS56985 | RUSTEL-AS - RUSTEL LLC, RU | SC | `evidence_increased` | 35 | 52 | +17 |
+| AS213541 | ws-telecom-sdn - WS Telecom Inc, US | RU | `evidence_increased` | 1678 | 1695 | +17 |
+| AS136526 | ALLCLOUD-AS-AP - ALLCLOUD LIMITED, HK | CN | `risk_level_changed` | 1 | 17 | +16 |
+| AS263015 | AS263015 - G7 Telecom Ltda, BR | BR | `risk_level_changed` | 17 | 1 | -16 |
+| AS152565 | JOYSVC-AS-IN - JOY SERVICES, IN | IN | `evidence_decreased` | 106 | 91 | -15 |
+| AS219209 | ALTAIR-AS - ALTAIR LLC, AM | US | `new_asn` | 0 | 14 | +14 |
+| AS212336 | BYTEVIRTLLC - ByteVirt LLC, US | US | `evidence_increased` | 159 | 170 | +11 |
+| AS26479 | SDC-AS - Point Broadband Fiber Holding, LLC, US | US | `risk_level_changed` | 25 | 15 | -10 |
+| AS154024 | FLEXEERE-IN - FLEXEERE IT SOLUTIONS PVT LTD, IN | IN | `evidence_increased` | 10 | 20 | +10 |
+| AS209372 | WSTelecom_Customers - WS Telecom Inc, US | RU | `evidence_increased` | 1654 | 1662 | +8 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_decreased` | 499174 | 499167 | -7 |
+| AS19905 | ARBORCLOUD - Arbor Cloud, US | US | `risk_level_changed` | 8 | 15 | +7 |
+| AS23650 | CHINANET-Jiangsu-Province-IDC - AS Number for CHINANET jiangsu province backbone, CN | CN | `evidence_decreased` | 96 | 89 | -7 |
+| AS55293 | A2HOSTING - A2 Hosting, Inc., US | US | `evidence_decreased` | 190 | 183 | -7 |
+| AS139779 | NHB2-AS-AP - Net@Home-Bamoul Branch, BD | BD | `evidence_increased` | 10 | 17 | +7 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
