@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-27T11:28:10Z`_
+_Last dataset build: `2026-12-28T13:43:08Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-27T11:28:10Z`_
+_Last updated: `2026-12-28T13:43:08Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_decreased` | 468 | 119 | -349 |
-| AS140607 | SIGNINN-AS-AP - Sign In (PVT) LTD, PK | PK | `risk_level_changed` | 110 | 27 | -83 |
-| AS42337 | RESPINA-AS - Respina Networks & Beyond PJSC, IR | AE | `evidence_decreased` | 737 | 661 | -76 |
-| AS4637 | ASN-TELSTRA-GLOBAL - Telstra Global, HK | US | `evidence_decreased` | 2427 | 2358 | -69 |
-| AS202736 | WISDOM - WISDOM CLOUD INTERNET TECHNOLOGY PTE. LTD., SG | JP | `evidence_increased` | 74 | 143 | +69 |
-| AS218322 | VNL-AS - Vsem Network LLC, GE | GB | `risk_level_changed` | 64 | 11 | -53 |
-| AS262539 | AS262539 - DUNET LTDA, BR | BR | `evidence_increased` | 14 | 61 | +47 |
-| AS24544 | LAWSCLOUDINFRASTRUCTURELIMITED-AS-HK - Law_s Cloud Infrastructure Limited, HK | CN | `evidence_increased` | 467 | 513 | +46 |
-| AS55933 | CLOUDIE-AS-AP - Cloudie Limited, HK | SC | `evidence_decreased` | 90 | 44 | -46 |
-| AS151080 | ANL-AS-AP - Asiatel Network Limited, BD | BD | `evidence_increased` | 31 | 76 | +45 |
-| AS266876 | AS266876 - DOUGLAS BIONDO BOSCHETTI(TECNOPAGE), PY | PY | `risk_level_changed` | 1 | 32 | +31 |
-| AS263015 | AS263015 - G7 Telecom Ltda, BR | BR | `risk_level_changed` | 1 | 17 | +16 |
-| AS210616 | SIBMEDVED-AS - SM Ltd., RU | CZ | `evidence_decreased` | 987 | 976 | -11 |
-| AS15924 | BORUSANTELEKOM-AS - Vodafone Net Iletisim Hizmetler AS, TR | TR | `evidence_increased` | 235 | 245 | +10 |
-| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_decreased` | 10524 | 10516 | -8 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 499167 | 499174 | +7 |
-| AS19905 | ARBORCLOUD - Arbor Cloud, US | SA | `risk_level_changed` | 15 | 8 | -7 |
-| AS23650 | CHINANET-Jiangsu-Province-IDC - AS Number for CHINANET jiangsu province backbone, CN | CN | `evidence_decreased` | 89 | 82 | -7 |
-| AS55293 | A2HOSTING - A2 Hosting, Inc., US | US | `evidence_increased` | 183 | 190 | +7 |
-| AS151300 | AS151300-85 - China Internet Network Information Center, CN | CN | `evidence_increased` | 58 | 65 | +7 |
-| AS152726 | DREAMENGINEERING-AS-AP - Dream Engineering, BD | UA | `evidence_increased` | 246 | 253 | +7 |
-| AS153531 | DCITPL-AS-AP - DATAGEEKS CLOUD IP TECHNOLOGY PRIVATE LIMITED, IN | IN | `risk_level_changed` | 42 | 49 | +7 |
-| AS209693 | OC-NETWORK - OC NETWORKS LIMITED, GB | US | `evidence_decreased` | 1935 | 1928 | -7 |
-| AS215211 | GOLDIPV4 - GOLD IP L.L.C-FZ, AE | AE | `evidence_increased` | 89 | 95 | +6 |
-| AS397423 | TIER-NET - Tier.Net Technologies LLC, US | US | `evidence_decreased` | 2069 | 2063 | -6 |
+| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_increased` | 119 | 468 | +349 |
+| AS140607 | SIGNINN-AS-AP - Sign In (PVT) LTD, PK | PK | `risk_level_changed` | 27 | 110 | +83 |
+| AS42337 | RESPINA-AS - Respina Networks & Beyond PJSC, IR | IR | `evidence_increased` | 661 | 737 | +76 |
+| AS211439 | locotorpi - Jurgita Jurgaitiene trading as LOCOTORPI, IE | UA | `evidence_increased` | 50 | 120 | +70 |
+| AS40676 | AS40676 - Psychz Networks, US | US | `evidence_increased` | 2581 | 2648 | +67 |
+| AS44673 | GALAKTIKA-AS - FOP Vitaly Podkhalyuzin Evgenyevich, UA | NL | `evidence_decreased` | 87 | 20 | -67 |
+| AS401696 | COGNETCLOUD - cognetcloud INC, US | HK | `evidence_decreased` | 1191 | 1142 | -49 |
+| AS60246 | PG-19 - Consumer Internet Cooperative PG-19, RU | AM | `evidence_increased` | 1800 | 1848 | +48 |
+| AS395904 | SERVURY - Servury, CA | US | `evidence_decreased` | 86 | 41 | -45 |
+| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_increased` | 1153 | 1190 | +37 |
+| AS44559 | ITHOSTLINE - IT HOSTLINE LTD, CY | SC | `evidence_decreased` | 3750 | 3715 | -35 |
+| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 499174 | 499208 | +34 |
+| AS136787 | PACKETHUBSA-AS-AP - PacketHub S.A., PA | PA | `evidence_decreased` | 195 | 165 | -30 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18810 | 18832 | +22 |
+| AS133731 | CLOUDIE-AS-AP - Cloudie Limited, HK | HK | `evidence_increased` | 353 | 371 | +18 |
+| AS211072 | MFI-AS - MFI INVESTMENTS LIMITED, CY | CY | `risk_level_changed` | 29 | 12 | -17 |
+| AS216416 | Evolus-Fibre - Evolus IT Solutions GmbH, AT | AT | `evidence_increased` | 422 | 439 | +17 |
+| AS44213 | NewStarMAX-ASN - Thaer A. T. Abuyousef trading as Abuyousef Co & Partners For General Trade, PS | ES | `risk_level_changed` | 5 | 20 | +15 |
+| AS48031 | XServerCloud - XServer OU, EE | SC | `evidence_decreased` | 983 | 968 | -15 |
+| AS141978 | IDNIC-ABS-AS-ID - PT Akses Bersama Sedaya, ID | ID | `risk_level_changed` | 17 | 3 | -14 |
+| AS202656 | XServerCloud - XServer OU, EE | SC | `evidence_decreased` | 7224 | 7210 | -14 |
+| AS210616 | SIBMEDVED-AS - SM Ltd., RU | CZ | `evidence_increased` | 976 | 987 | +11 |
+| AS137039 | ZT-AS-AP - Zohak Technology (Z-Tech), AF | AF | `risk_level_changed` | 3 | 13 | +10 |
+| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_decreased` | 48373 | 48364 | -9 |
+| AS147281 | LUCKYNET-AS-IN - Luckynet9 Private Limited, IN | AE | `risk_level_changed` | 93 | 84 | -9 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
