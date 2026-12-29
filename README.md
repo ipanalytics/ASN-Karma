@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-28T13:43:08Z`_
+_Last dataset build: `2026-12-29T13:07:06Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-28T13:43:08Z`_
+_Last updated: `2026-12-29T13:07:06Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS135951 | WEBICO-AS-VN - Webico Company Limited, VN | VN | `evidence_increased` | 119 | 468 | +349 |
-| AS140607 | SIGNINN-AS-AP - Sign In (PVT) LTD, PK | PK | `risk_level_changed` | 27 | 110 | +83 |
-| AS42337 | RESPINA-AS - Respina Networks & Beyond PJSC, IR | IR | `evidence_increased` | 661 | 737 | +76 |
-| AS211439 | locotorpi - Jurgita Jurgaitiene trading as LOCOTORPI, IE | UA | `evidence_increased` | 50 | 120 | +70 |
-| AS40676 | AS40676 - Psychz Networks, US | US | `evidence_increased` | 2581 | 2648 | +67 |
-| AS44673 | GALAKTIKA-AS - FOP Vitaly Podkhalyuzin Evgenyevich, UA | NL | `evidence_decreased` | 87 | 20 | -67 |
-| AS401696 | COGNETCLOUD - cognetcloud INC, US | HK | `evidence_decreased` | 1191 | 1142 | -49 |
-| AS60246 | PG-19 - Consumer Internet Cooperative PG-19, RU | AM | `evidence_increased` | 1800 | 1848 | +48 |
-| AS395904 | SERVURY - Servury, CA | US | `evidence_decreased` | 86 | 41 | -45 |
-| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_increased` | 1153 | 1190 | +37 |
-| AS44559 | ITHOSTLINE - IT HOSTLINE LTD, CY | SC | `evidence_decreased` | 3750 | 3715 | -35 |
-| AS16509 | AMAZON-02 - Amazon.com, Inc., US | US | `evidence_increased` | 499174 | 499208 | +34 |
-| AS136787 | PACKETHUBSA-AS-AP - PacketHub S.A., PA | PA | `evidence_decreased` | 195 | 165 | -30 |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18810 | 18832 | +22 |
-| AS133731 | CLOUDIE-AS-AP - Cloudie Limited, HK | HK | `evidence_increased` | 353 | 371 | +18 |
-| AS211072 | MFI-AS - MFI INVESTMENTS LIMITED, CY | CY | `risk_level_changed` | 29 | 12 | -17 |
-| AS216416 | Evolus-Fibre - Evolus IT Solutions GmbH, AT | AT | `evidence_increased` | 422 | 439 | +17 |
-| AS44213 | NewStarMAX-ASN - Thaer A. T. Abuyousef trading as Abuyousef Co & Partners For General Trade, PS | ES | `risk_level_changed` | 5 | 20 | +15 |
-| AS48031 | XServerCloud - XServer OU, EE | SC | `evidence_decreased` | 983 | 968 | -15 |
-| AS141978 | IDNIC-ABS-AS-ID - PT Akses Bersama Sedaya, ID | ID | `risk_level_changed` | 17 | 3 | -14 |
-| AS202656 | XServerCloud - XServer OU, EE | SC | `evidence_decreased` | 7224 | 7210 | -14 |
-| AS210616 | SIBMEDVED-AS - SM Ltd., RU | CZ | `evidence_increased` | 976 | 987 | +11 |
-| AS137039 | ZT-AS-AP - Zohak Technology (Z-Tech), AF | AF | `risk_level_changed` | 3 | 13 | +10 |
-| AS4837 | CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN | CN | `evidence_decreased` | 48373 | 48364 | -9 |
-| AS147281 | LUCKYNET-AS-IN - Luckynet9 Private Limited, IN | AE | `risk_level_changed` | 93 | 84 | -9 |
+| AS137899 | ILAYERLIMITED-AS-AP - I LAYER LIMITED, HK | SC | `evidence_increased` | 18 | 1097 | +1079 |
+| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_decreased` | 1190 | 111 | -1079 |
+| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_increased` | 10513 | 10866 | +353 |
+| AS35916 | MULTA-ASN1 - MULTACOM CORPORATION, US | SC | `evidence_decreased` | 2954 | 2675 | -279 |
+| AS9123 | TimeWeb-AS - JSC _TIMEWEB_, RU | RU | `evidence_increased` | 5036 | 5159 | +123 |
+| AS212335 | Internet-2 - Simoresta UAB, LT | AE | `evidence_increased` | 10 | 130 | +120 |
+| AS209372 | WSTelecom_Customers - WS Telecom Inc, US | RU | `evidence_decreased` | 1662 | 1565 | -97 |
+| AS207359 | TochkaNetwork-AS - Tochka Network LLC, GE | CH | `evidence_decreased` | 177 | 82 | -95 |
+| AS152606 | LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION, BD | UA | `evidence_decreased` | 149 | 56 | -93 |
+| AS214208 | IPElis - Elisteka UAB, LT | AE | `evidence_increased` | 28 | 102 | +74 |
+| AS402899 | PTLHL - Prestige Travel Luggage House LLC, US | UA | `evidence_increased` | 13 | 83 | +70 |
+| AS44559 | ITHOSTLINE - IT HOSTLINE LTD, CY | SC | `evidence_decreased` | 3715 | 3647 | -68 |
+| AS44673 | GALAKTIKA-AS - FOP Vitaly Podkhalyuzin Evgenyevich, UA | NL | `evidence_increased` | 20 | 87 | +67 |
+| AS31034 | ARUBA-ASN - Aruba S.p.A., IT | IT | `evidence_increased` | 1931 | 1997 | +66 |
+| AS49367 | ASSEFLOW - Seflow s.r.l., IT | IT | `evidence_decreased` | 151 | 85 | -66 |
+| AS45691 | DODO-CORE - DODO K.K., JP | JP | `evidence_increased` | 8 | 67 | +59 |
+| AS401776 | AS-CUSTOMER - IDC Cube, US | AE | `evidence_increased` | 52 | 109 | +57 |
+| AS35682 | BESTINTERNETSOLUTION-AS - BEST INTERNET SOLUTION XK, UZ | AE | `evidence_decreased` | 97 | 44 | -53 |
+| AS395904 | SERVURY - Servury, CA | US | `evidence_increased` | 41 | 86 | +45 |
+| AS328608 | Africa on Cloud - Africa on Cloud, ZA | SC | `evidence_decreased` | 1249 | 1208 | -41 |
+| AS33333 | OBJX - objx.net, LLC, US | US | `evidence_decreased` | 70 | 31 | -39 |
+| AS203446 | AS203446 - SMARTNET Germany GmbH, DE | DE | `evidence_increased` | 183 | 222 | +39 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168939 | 168971 | +32 |
+| AS140227 | HKCICL-AS-AP - Hong Kong Communications International Co., Limited, HK | HK | `evidence_decreased` | 324 | 292 | -32 |
+| AS136787 | PACKETHUBSA-AS-AP - PacketHub S.A., PA | PA | `evidence_increased` | 165 | 195 | +30 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
