@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-29T13:07:06Z`_
+_Last dataset build: `2026-12-30T12:19:03Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-29T13:07:06Z`_
+_Last updated: `2026-12-30T12:19:03Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS137899 | ILAYERLIMITED-AS-AP - I LAYER LIMITED, HK | SC | `evidence_increased` | 18 | 1097 | +1079 |
-| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_decreased` | 1190 | 111 | -1079 |
-| AS17561 | LCS-AS-AP - LARUS Limited, HK | SC | `evidence_increased` | 10513 | 10866 | +353 |
-| AS35916 | MULTA-ASN1 - MULTACOM CORPORATION, US | SC | `evidence_decreased` | 2954 | 2675 | -279 |
-| AS9123 | TimeWeb-AS - JSC _TIMEWEB_, RU | RU | `evidence_increased` | 5036 | 5159 | +123 |
-| AS212335 | Internet-2 - Simoresta UAB, LT | AE | `evidence_increased` | 10 | 130 | +120 |
-| AS209372 | WSTelecom_Customers - WS Telecom Inc, US | RU | `evidence_decreased` | 1662 | 1565 | -97 |
-| AS207359 | TochkaNetwork-AS - Tochka Network LLC, GE | CH | `evidence_decreased` | 177 | 82 | -95 |
-| AS152606 | LINK4COMMUNICATION-AS-AP - LINK4 COMMUNICATION, BD | UA | `evidence_decreased` | 149 | 56 | -93 |
-| AS214208 | IPElis - Elisteka UAB, LT | AE | `evidence_increased` | 28 | 102 | +74 |
-| AS402899 | PTLHL - Prestige Travel Luggage House LLC, US | UA | `evidence_increased` | 13 | 83 | +70 |
-| AS44559 | ITHOSTLINE - IT HOSTLINE LTD, CY | SC | `evidence_decreased` | 3715 | 3647 | -68 |
-| AS44673 | GALAKTIKA-AS - FOP Vitaly Podkhalyuzin Evgenyevich, UA | NL | `evidence_increased` | 20 | 87 | +67 |
-| AS31034 | ARUBA-ASN - Aruba S.p.A., IT | IT | `evidence_increased` | 1931 | 1997 | +66 |
-| AS49367 | ASSEFLOW - Seflow s.r.l., IT | IT | `evidence_decreased` | 151 | 85 | -66 |
-| AS45691 | DODO-CORE - DODO K.K., JP | JP | `evidence_increased` | 8 | 67 | +59 |
-| AS401776 | AS-CUSTOMER - IDC Cube, US | AE | `evidence_increased` | 52 | 109 | +57 |
-| AS35682 | BESTINTERNETSOLUTION-AS - BEST INTERNET SOLUTION XK, UZ | AE | `evidence_decreased` | 97 | 44 | -53 |
-| AS395904 | SERVURY - Servury, CA | US | `evidence_increased` | 41 | 86 | +45 |
-| AS328608 | Africa on Cloud - Africa on Cloud, ZA | SC | `evidence_decreased` | 1249 | 1208 | -41 |
-| AS33333 | OBJX - objx.net, LLC, US | US | `evidence_decreased` | 70 | 31 | -39 |
-| AS203446 | AS203446 - SMARTNET Germany GmbH, DE | DE | `evidence_increased` | 183 | 222 | +39 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168939 | 168971 | +32 |
-| AS140227 | HKCICL-AS-AP - Hong Kong Communications International Co., Limited, HK | HK | `evidence_decreased` | 324 | 292 | -32 |
-| AS136787 | PACKETHUBSA-AS-AP - PacketHub S.A., PA | PA | `evidence_increased` | 165 | 195 | +30 |
+| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 18815 | 19931 | +1116 |
+| AS11404 | AS-WAVE-1 - Wave Broadband, US | US | `evidence_decreased` | 8111 | 6999 | -1112 |
+| AS401696 | COGNETCLOUD - cognetcloud INC, US | US | `evidence_decreased` | 1129 | 195 | -934 |
+| AS20598 | CYBERSPACE-AS - IDDQD-AS, IL | NG | `evidence_decreased` | 626 | 61 | -565 |
+| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_increased` | 111 | 587 | +476 |
+| AS137899 | ILAYERLIMITED-AS-AP - I LAYER LIMITED, HK | SC | `evidence_increased` | 1097 | 1555 | +458 |
+| AS5713 | Telkom SA Ltd. - Telkom SA Ltd., ZA | ZA | `evidence_increased` | 161 | 350 | +189 |
+| AS37457 | Telkom SA Ltd. - Telkom SA Ltd., ZA | ZA | `evidence_decreased` | 982 | 793 | -189 |
+| AS213438 | colocatel-inc - ColocaTel Inc., SC | BG | `evidence_increased` | 125 | 285 | +160 |
+| AS198364 | BANATSYNC-SRL - BANATSYNC SRL, RO | US | `evidence_decreased` | 435 | 279 | -156 |
+| AS147224 | WSNL-AS-IN - WSNL BROADBAND PRIVATE LIMITED, IN | IN | `evidence_decreased` | 271 | 119 | -152 |
+| AS142111 | AIYUN-AS-AP - Zhejiang Aiyun Network Technology Co Ltd, CN | LT | `evidence_decreased` | 167 | 31 | -136 |
+| AS152672 | AIYUN-AS-AP - Aiyun (HK) Network, CN | US | `risk_level_changed` | 282 | 418 | +136 |
+| AS45305 | LDP-AS-ID - Lintas Data Prima, PT, ID | ID | `evidence_increased` | 374 | 502 | +128 |
+| AS136809 | FASTZONEIT-AS-AP - FAST ZONE IT, BD | AE | `evidence_decreased` | 351 | 224 | -127 |
+| AS52180 | ELITELINE-AS - Nikolay Victorovich Kucheruk PE, UA | EE | `risk_level_changed` | 75 | 201 | +126 |
+| AS52368 | AS52368 - ZAM LTDA., CL | CL | `evidence_decreased` | 370 | 246 | -124 |
+| AS205941 | LSG - Lungu Stefan Gabriel, RO | US | `risk_level_changed` | 127 | 4 | -123 |
+| AS213220 | DATA-DELTA-AS - Delta Ltd, RU | CZ | `evidence_decreased` | 550 | 427 | -123 |
+| AS218995 | BMD3-AS - Bobeica Mihaita David, RO | CA | `new_asn` | 0 | 123 | +123 |
+| AS216475 | nktelecom - NKtelecom INC, US | AE | `evidence_decreased` | 500 | 383 | -117 |
+| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `evidence_decreased` | 242 | 143 | -99 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 168971 | 168875 | -96 |
+| AS263702 | AS263702 - GRUPO ZGH SPA, CL | US | `evidence_increased` | 464 | 558 | +94 |
+| AS217712 | COREPATH - COREPATH LLC, US | DE | `new_asn` | 0 | 90 | +90 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
