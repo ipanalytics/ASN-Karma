@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2026-12-31T12:44:27Z`_
+_Last dataset build: `2027-01-01T13:14:14Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2026-12-31T12:44:27Z`_
+_Last updated: `2027-01-01T13:14:14Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS3257 | GTT-BACKBONE - GTT Communications Inc., US | US | `evidence_increased` | 19931 | 20243 | +312 |
-| AS213173 | NSP_LLC - NSP LLC, KG | KG | `risk_level_changed` | 9 | 265 | +256 |
-| AS6079 | RCN-AS - RCN, US | US | `evidence_decreased` | 25130 | 24908 | -222 |
-| AS213220 | DATA-DELTA-AS - Delta Ltd, RU | CZ | `evidence_increased` | 427 | 550 | +123 |
-| AS396999 | TURNEL - TURNEL LLC, US | PR | `new_asn` | 0 | 123 | +123 |
-| AS147224 | WSNL-AS-IN - WSNL BROADBAND PRIVATE LIMITED, IN | IN | `evidence_increased` | 119 | 185 | +66 |
-| AS61154 | INTEGRADESIGN - IDHosting Sp. z o. o., PL | PL | `evidence_decreased` | 174 | 109 | -65 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_increased` | 168875 | 168933 | +58 |
-| AS151300 | AS151300-85 - China Internet Network Information Center, CN | CN | `risk_level_changed` | 72 | 15 | -57 |
-| AS212477 | ROYALE-AS - RoyaleHosting B.V., NL | NL | `evidence_decreased` | 1210 | 1154 | -56 |
-| AS207326 | HostLAB - HostLAB Bilisim Teknolojileri A.S., TR | TR | `evidence_decreased` | 178 | 125 | -53 |
-| AS23650 | CHINANET-Jiangsu-Province-IDC - AS Number for CHINANET jiangsu province backbone, CN | CN | `evidence_increased` | 84 | 132 | +48 |
-| AS31034 | ARUBA-ASN - Aruba S.p.A., IT | IT | `evidence_increased` | 1931 | 1975 | +44 |
-| AS49367 | ASSEFLOW - Seflow s.r.l., IT | IT | `evidence_decreased` | 151 | 107 | -44 |
-| AS214238 | iwihost - HOST TELECOM LTD, GB | SC | `evidence_increased` | 813 | 857 | +44 |
-| AS207957 | ServHost-AS - SERV.HOST GROUP LTD, GB | US | `evidence_increased` | 2396 | 2438 | +42 |
-| AS8048 | AS8048 - CANTV Servicios, Venezuela, VE | VE | `evidence_decreased` | 1365 | 1325 | -40 |
-| AS140227 | HKCICL-AS-AP - Hong Kong Communications International Co., Limited, HK | HK | `evidence_decreased` | 332 | 292 | -40 |
-| AS33333 | OBJX - objx.net, LLC, US | US | `evidence_increased` | 31 | 70 | +39 |
-| AS203446 | AS203446 - SMARTNET Germany GmbH, DE | DE | `evidence_decreased` | 222 | 183 | -39 |
-| AS7377 | UCSD - University of California, San Diego, US | US | `evidence_increased` | 270 | 308 | +38 |
-| AS401152 | ACEDATACENTERS-DCH - Ace Data Centers II, L.L.C., US | US | `evidence_increased` | 280 | 316 | +36 |
-| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_decreased` | 587 | 555 | -32 |
-| AS219288 | SOULFUL-AS - SOULFUL HOSTING LTD, GB | AE | `evidence_increased` | 98 | 127 | +29 |
-| AS24544 | LAWSCLOUDINFRASTRUCTURELIMITED-AS-HK - Law_s Cloud Infrastructure Limited, HK | CN | `evidence_increased` | 528 | 553 | +25 |
+| AS197196 | PANSTAR-AS - PANSTAR CLOUD LIMITED, HK | US | `evidence_increased` | 58 | 728 | +670 |
+| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 168933 | 168307 | -626 |
+| AS36849 | SAEOL-1-ASN - 1st Amendment Encrypted Openness LLC, US | US | `evidence_decreased` | 1023 | 581 | -442 |
+| AS198566 | MAMUTRAHAL - MAMUT RAHAL SOFTWARE - FZCO, AE | SC | `risk_level_changed` | 874 | 716 | -158 |
+| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 17932 | 18072 | +140 |
+| AS29852 | HONEST - Honest Networks, LLC, US | US | `evidence_decreased` | 283 | 143 | -140 |
+| AS906 | DMIT - DMIT Cloud Services, US | US | `evidence_decreased` | 1209 | 1081 | -128 |
+| AS32519 | DMIT-SERVICES - DMIT Cloud Services, US | US | `risk_level_changed` | 7 | 135 | +128 |
+| AS5769 | VIDEOTRON - Videotron Ltee, CA | CA | `evidence_decreased` | 653 | 543 | -110 |
+| AS154950 | IRINN-CRIPL-AS-IN - CRAPPLET INFOTECH PRIVATE LIMITED, IN | IN | `evidence_increased` | 74 | 160 | +86 |
+| AS54801 | ZILLION-NETWORK - Zillion Network Inc., US | SC | `evidence_decreased` | 1344 | 1270 | -74 |
+| AS139646 | HONG7-AS-AP - HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED, HK | SC | `evidence_increased` | 39 | 113 | +74 |
+| AS38264 | WATEEN-IMS-PK-AS-AP - National WiMAX/IMS environment, PK | PK | `evidence_decreased` | 551 | 489 | -62 |
+| AS25198 | ZetServers - INTERKVM HOST SRL, RO | RO | `evidence_decreased` | 1481 | 1421 | -60 |
+| AS147281 | LUCKYNET-AS-IN - Luckynet9 Private Limited, IN | AE | `evidence_increased` | 83 | 136 | +53 |
+| AS209693 | OC-NETWORK - OC NETWORKS LIMITED, GB | US | `evidence_increased` | 1892 | 1935 | +43 |
+| AS8048 | AS8048 - CANTV Servicios, Venezuela, VE | VE | `evidence_increased` | 1325 | 1365 | +40 |
+| AS37125 | Layer3 Limited - Layer3 Limited, NG | NG | `evidence_decreased` | 64 | 25 | -39 |
+| AS7377 | UCSD - University of California, San Diego, US | US | `evidence_decreased` | 308 | 270 | -38 |
+| AS218105 | EXPRESS - Express Technologies Ltd, VG | NL | `risk_level_changed` | 3383 | 3345 | -38 |
+| AS4922 | SHENTEL - Shenandoah Cable Television LLC, US | US | `evidence_increased` | 53 | 87 | +34 |
+| AS29713 | ELIA-60 - Reliable Hosting Services, US | US | `risk_level_changed` | 35 | 1 | -34 |
+| AS152726 | DREAMENGINEERING-AS-AP - Dream Engineering, BD | UA | `evidence_decreased` | 262 | 229 | -33 |
+| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `evidence_decreased` | 118 | 85 | -33 |
+| AS3223 | VOXILITY - Voxility LLP, GB | GB | `evidence_decreased` | 351 | 323 | -28 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
