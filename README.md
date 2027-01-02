@@ -23,7 +23,7 @@ ASN Karma is a Go pipeline for building ASN-level risk datasets from observed Bl
 Fresh dataset artifacts are published by the scheduled build. The links below point at the latest GitHub Release assets.
 
 <!-- ASN_KARMA_RELEASE_START -->
-_Last dataset build: `2027-01-01T13:14:14Z`_
+_Last dataset build: `2027-01-02T11:47:07Z`_
 
 [Open latest GitHub release](https://github.com/ipanalytics/ASN-Karma/releases/tag/asn-karma-latest)
 
@@ -209,35 +209,35 @@ go run ./cmd/asn-karma -input data/blackroute.jsonl -out release
 The scheduled build updates this table from `asn-changes.jsonl`. It shows the largest ASN-level deltas compared with the previous persisted history snapshot.
 
 <!-- ASN_KARMA_TABLE_START -->
-_Last updated: `2027-01-01T13:14:14Z`_
+_Last updated: `2027-01-02T11:47:07Z`_
 
 | ASN | Name | Country | Change | Previous | Current | Evidence Delta |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| AS197196 | PANSTAR-AS - PANSTAR CLOUD LIMITED, HK | US | `evidence_increased` | 58 | 728 | +670 |
-| AS174 | COGENT-174 - Cogent Communications, LLC, US | US | `evidence_decreased` | 168933 | 168307 | -626 |
-| AS36849 | SAEOL-1-ASN - 1st Amendment Encrypted Openness LLC, US | US | `evidence_decreased` | 1023 | 581 | -442 |
-| AS198566 | MAMUTRAHAL - MAMUT RAHAL SOFTWARE - FZCO, AE | SC | `risk_level_changed` | 874 | 716 | -158 |
-| AS2914 | NTT-DATA-2914 - NTT America, Inc., US | US | `evidence_increased` | 17932 | 18072 | +140 |
-| AS29852 | HONEST - Honest Networks, LLC, US | US | `evidence_decreased` | 283 | 143 | -140 |
-| AS906 | DMIT - DMIT Cloud Services, US | US | `evidence_decreased` | 1209 | 1081 | -128 |
-| AS32519 | DMIT-SERVICES - DMIT Cloud Services, US | US | `risk_level_changed` | 7 | 135 | +128 |
-| AS5769 | VIDEOTRON - Videotron Ltee, CA | CA | `evidence_decreased` | 653 | 543 | -110 |
-| AS154950 | IRINN-CRIPL-AS-IN - CRAPPLET INFOTECH PRIVATE LIMITED, IN | IN | `evidence_increased` | 74 | 160 | +86 |
-| AS54801 | ZILLION-NETWORK - Zillion Network Inc., US | SC | `evidence_decreased` | 1344 | 1270 | -74 |
-| AS139646 | HONG7-AS-AP - HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED, HK | SC | `evidence_increased` | 39 | 113 | +74 |
-| AS38264 | WATEEN-IMS-PK-AS-AP - National WiMAX/IMS environment, PK | PK | `evidence_decreased` | 551 | 489 | -62 |
-| AS25198 | ZetServers - INTERKVM HOST SRL, RO | RO | `evidence_decreased` | 1481 | 1421 | -60 |
-| AS147281 | LUCKYNET-AS-IN - Luckynet9 Private Limited, IN | AE | `evidence_increased` | 83 | 136 | +53 |
-| AS209693 | OC-NETWORK - OC NETWORKS LIMITED, GB | US | `evidence_increased` | 1892 | 1935 | +43 |
-| AS8048 | AS8048 - CANTV Servicios, Venezuela, VE | VE | `evidence_increased` | 1325 | 1365 | +40 |
-| AS37125 | Layer3 Limited - Layer3 Limited, NG | NG | `evidence_decreased` | 64 | 25 | -39 |
-| AS7377 | UCSD - University of California, San Diego, US | US | `evidence_decreased` | 308 | 270 | -38 |
-| AS218105 | EXPRESS - Express Technologies Ltd, VG | NL | `risk_level_changed` | 3383 | 3345 | -38 |
-| AS4922 | SHENTEL - Shenandoah Cable Television LLC, US | US | `evidence_increased` | 53 | 87 | +34 |
-| AS29713 | ELIA-60 - Reliable Hosting Services, US | US | `risk_level_changed` | 35 | 1 | -34 |
-| AS152726 | DREAMENGINEERING-AS-AP - Dream Engineering, BD | UA | `evidence_decreased` | 262 | 229 | -33 |
-| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `evidence_decreased` | 118 | 85 | -33 |
-| AS3223 | VOXILITY - Voxility LLP, GB | GB | `evidence_decreased` | 351 | 323 | -28 |
+| AS54905 | DIGITAL-LANDSCAPE - Digital Landscape, Inc., US | US | `new_asn` | 0 | 1241 | +1241 |
+| AS36849 | SAEOL-1-ASN - 1st Amendment Encrypted Openness LLC, US | US | `evidence_increased` | 581 | 1215 | +634 |
+| AS401701 | COGNETCLOUD-2 - cognetcloud INC, US | SC | `evidence_decreased` | 555 | 245 | -310 |
+| AS137899 | ILAYERLIMITED-AS-AP - I LAYER LIMITED, HK | SC | `evidence_increased` | 1564 | 1866 | +302 |
+| AS906 | DMIT - DMIT Cloud Services, US | US | `evidence_increased` | 1081 | 1209 | +128 |
+| AS32519 | DMIT-SERVICES - DMIT Cloud Services, US | US | `risk_level_changed` | 135 | 7 | -128 |
+| AS40676 | AS40676 - Psychz Networks, US | US | `evidence_increased` | 2674 | 2752 | +78 |
+| AS46261 | QUICKPACKET - QuickPacket, LLC, US | US | `evidence_decreased` | 2746 | 2672 | -74 |
+| AS54801 | ZILLION-NETWORK - Zillion Network Inc., US | SC | `evidence_increased` | 1270 | 1339 | +69 |
+| AS60949 | AS-4XSOLUTIONS - 4x Solutions UK LTD, GB | ZA | `risk_level_changed` | 72 | 3 | -69 |
+| AS131471 | LOGINMEPVTLTD-AS-AP - Login.Me (Pvt) Ltd, PK | PK | `evidence_increased` | 1129 | 1198 | +69 |
+| AS139646 | HONG7-AS-AP - HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED, HK | SG | `evidence_decreased` | 113 | 44 | -69 |
+| AS217916 | SUBNETPANEL-EU - Hop Bilisim Teknolojileri Anonim Sirketi, TR | TR | `evidence_increased` | 85 | 140 | +55 |
+| AS214647 | YADDA - Yadda OU, EE | RO | `risk_level_changed` | 84 | 31 | -53 |
+| AS26042 | FIBERSTATE - FiberState, LLC, US | US | `evidence_increased` | 317 | 365 | +48 |
+| AS211486 | AAA-AS - Alferov Aleksey Aleksandrovich, RU | GE | `evidence_decreased` | 71 | 23 | -48 |
+| AS37125 | Layer3 Limited - Layer3 Limited, NG | NG | `evidence_increased` | 25 | 64 | +39 |
+| AS209413 | DEDIK-CH - DEDIK SERVICES LIMITED, GB | AE | `risk_level_changed` | 50 | 15 | -35 |
+| AS4922 | SHENTEL - Shenandoah Cable Television LLC, US | US | `evidence_decreased` | 87 | 53 | -34 |
+| AS29713 | ELIA-60 - Reliable Hosting Services, US | US | `risk_level_changed` | 1 | 35 | +34 |
+| AS215540 | GCS-AS - GLOBAL CONNECTIVITY SOLUTIONS LLP, GB | RU | `evidence_decreased` | 6000 | 5972 | -28 |
+| AS200912 | KRAUSE-AS - Joel Krause, DE | LT | `evidence_decreased` | 72 | 45 | -27 |
+| AS52594 | AS52594 - VISALINK SERVICOS DE COMUNICACAO LTDA., BR | BR | `evidence_increased` | 20 | 42 | +22 |
+| AS200436 | tehrangaming-com - Patron Technology Persia Ltd, IR | IR | `risk_level_changed` | 30 | 8 | -22 |
+| AS39558 | IPResurs-AS - IP Resurs Ltd., UA | RU | `evidence_decreased` | 95 | 76 | -19 |
 
 <!-- ASN_KARMA_TABLE_END -->
 
